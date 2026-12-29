@@ -1,0 +1,1118 @@
+	VISF (Whole Mod)	VISF（整个模组）
+	Turns the whole mod on or off. Your keys are in the Keybinds tab.	开启或关闭整个模组。你的按键在“按键”标签页。
+	Pole Dance & Street Twerk	钢管舞与街头电臀舞
+	Lucia, Mandy and Vicki can dance on stripper poles, and twerk anywhere on foot, with empty hands and outside missions. For a pole, hold aim next to it.	Lucia、Mandy 和 Vicki 可以跳钢管舞，步行、空手且不在任务中时可随处跳电臀舞。跳钢管舞时，请在钢管旁持续瞄准。
+	Street Clients	街头客人
+	When Lucia twerks outdoors by a road, a passing male NPC driver can pull up, negotiate a rate, drive to a secluded spot, engage in car sex, and pay real Wallet cash.	Lucia 在路边跳电臀舞时，路过的男司机可能会停车谈价，开到僻静处车震，并付真实的钱包现金。
+	Strip Club Job (The Jack of Hearts)	脱衣舞俱乐部工作（The Jack of Hearts）
+	Let Lucia/Mandy/Vicki clock in at The Jack of Hearts, perform stage pole shifts for live patron crowd tips, invite customers to native VIP lap dances, and offer VISF VIP happy endings for real Wallet cash.	Lucia、Mandy 或 Vicki 可以在 The Jack of Hearts 上班：登台跳钢管舞赚观众小费，邀请客人跳 VIP 膝上舞，并提供 VISF 的 VIP 特殊服务，赚取真实的钱包现金。
+	Choose whether Lucia's Fappages app lists her as an escort/dancer taking paying apartment incall clients (earn cash + 3D tips) or hires male escorts (pay cash).	选择 Lucia 的 Fappages 应用用途：以伴游/舞者身份在公寓接待付费客人（赚现金 + 3D 小费），或雇佣男伴游（付现金）。
+	Take Paying Clients (Earn Cash)	接待付费客人（赚钱）
+	Hire Male Escorts (Pay Cash)	雇佣男伴游（付钱）
+	Free Scene Movement	自由移动场景
+	Allow whole-scene movement through walls, furniture and floors. Use Reset Position to return. Off by default.	允许整个场景穿过墙壁、家具和地板移动。用“重置位置”恢复。默认关闭。
+	Three-Person Scenes (Experimental)	三人场景（实验性）
+	With two compatible companions, Quick Start or Spend Time starts a three-person scene on clear ground or on a bed. Requires matching three-person animation packs. Off by default.	有两名合适的同伴时，“快速开始”或“共度时光”会在空地或床上开始三人场景。需要对应的三人动作包。默认关闭。
+	Jason & Lucia Prompts	Jason 与 Lucia 的选项
+	Show Spend Time, furniture, wall and car prompts between Jason and Lucia. Turning this off keeps Send Home, manual shortcuts and other contacts available.	在 Jason 和 Lucia 之间显示共度时光、家具、墙壁和车辆选项。关闭后仍保留“送回家”、手动快捷键和其他联系人。
+	Furniture Prompts	家具选项
+	Show contextual intimacy prompts on apartment & safehouse beds, couches, chairs, tables, counters, and walls (turn OFF to keep only Spend Time, cars/outdoors, and native bed/couch/TV prompts).	在公寓和安全屋的床、沙发、椅子、桌子、台面和墙边显示亲密选项（关闭后只保留“共度时光”、车辆/户外以及游戏自带的床、沙发、电视选项）。
+	Auto Undress	自动脱衣
+	Automatically strip clothing layers defined by each stage, add Mandy's nude body pieces, and restore original outfits on exit.	自动脱下每个阶段指定的衣物，添加 Mandy 的裸体部件，退出时恢复原来的服装。
+	Clothes Safe From Other Mods	服装不受其他模组影响
+	Mods that dress people, as Protagonist Swap or Kerosene, do not change what is taken off in a scene, nor what comes back after it. On by default.	Protagonist Swap、Kerosene 等换装模组不会改变场景中脱下的衣物，也不会影响结束后恢复的衣物。默认开启。
+	Male Pose	男性姿态
+	Pose Jason's embedded MH_C_PenisBase..Tip bones upright during active scenes.	场景进行时让 Jason 的 MH_C_PenisBase..Tip 骨骼保持直立。
+	Breast Physics	胸部物理
+	Real-time 3D spring-damper physics on female SEC_L/R_Full_Breast and SEC_L/R_Mid_Breast bones.	对女性骨骼 SEC_L/R_Full_Breast 和 SEC_L/R_Mid_Breast 使用实时 3D 弹簧阻尼物理。
+	Booty Physics	臀部物理
+	Real-time 3D spring-damper physics on female MH_L_Butt, MH_R_Butt, and BM_pelvisRear bones.	对女性骨骼 MH_L_Butt、MH_R_Butt 和 BM_pelvisRear 使用实时 3D 弹簧阻尼物理。
+	Auto Size & Alignment	自动尺寸与对齐
+	Live VICBBE/OBody-aware torso/limb clearance, vaginal/oral shaft aiming, and anti-protrusion depth guard.	兼容 VICBBE/OBody 的实时躯干与四肢间距、阴道/口部瞄准以及防穿模深度保护。
+	Scene Cameras	场景镜头
+	Change between Free Orbit, Jason POV, Mandy POV and Close-Up cameras during scenes.	在场景中切换自由环绕、Jason 视角、Mandy 视角和特写镜头。
+	Scene Notifications	场景提示
+	Show short on-screen popups when switching stage, camera/POV, speed, or outfit (turn OFF for a clean HUD).	切换阶段、镜头/视角、速度或服装时显示简短提示（关闭可保持画面干净）。
+	Club & Street Flirting	俱乐部与街头搭讪
+	Show native Flirt prompts on women in Vice City clubs & on the streets — smooth or bold lines with real rejection odds; take her home if she's into you!	在 Vice City 的俱乐部和街头对女性显示搭讪选项：温柔或大胆的台词，有真实的拒绝概率。她对你有意思就带她回家！
+	She Stands Still	她会站住
+	The woman Jason talks to stays where she is, facing him, until the talk is over. Off by default.	与 Jason 交谈的女性会站在原地面向他，直到谈话结束。默认关闭。
+	Street Dates Follow You	街头约会对象跟随你
+	Women met on the street walk after Jason and get in and out of his car with direct orders. Read when she says yes. Off by default.	街头认识的女性会跟着 Jason 走，并按直接指令上下他的车。在她答应时读取。默认关闭。
+	Three Controls On Screen	屏幕上的三个操作
+	Keep the end, next stage and next animation controls on the bottom right during a scene. Off by default.	场景进行时在右下角保留结束、下一阶段和下一动作的操作提示。默认关闭。
+	Controls Panel	操作面板
+	Show every control of the scene in a small panel on the bottom right, with your own keys or buttons. Needs VISE. Off by default.	在右下角的小面板中显示场景的所有操作和你自己的按键。需要 VISE。默认关闭。
+	Panel Shows	面板显示
+	Which controls the panel shows. Auto follows the keyboard or the controller, whichever you used last.	面板显示哪种操作。“自动”会跟随你最后使用的键盘或手柄。
+	Auto	自动
+	Keyboard	键盘
+	Controller	手柄
+	Text Size	文字大小
+	How big the sentences at the bottom of the screen are in a talk. It changes at once. The balloon of a message you send follows it. The answers and the hearts stay as they are.	谈话时屏幕底部句子的大小。立即生效。你发送的消息气泡也随之改变。回答和爱心保持不变。
+	Small	小
+	Normal	普通
+	Large	大
+	Very Large	特大
+	This Page In The Pause Menu	暂停菜单中的此页面
+	Keep this VISF Settings page when other mods such as Custom Radio use the pause menu too. Read when the game starts. If you turn it off, turn it back on in mods.ini. Off by default.	当 Custom Radio 等其他模组也使用暂停菜单时，保留此 VISF Settings 页面。游戏启动时读取。若关闭，需在 mods.ini 中重新开启。默认关闭。
+	Show Options	显示选项
+	Hold aim on someone with empty hands to get the mod's option next to Greet: Flirt, or spend time and send home. Those no longer show by themselves. With a controller it needs 'Choose Without A Dialog'. Off by default.	空手持续瞄准某人，会在“打招呼”旁显示模组选项：搭讪，或共度时光和送回家。它们不再自动出现。使用手柄时需要“不用对话框选择”。默认关闭。
+	Choose Without A Dialog	不用对话框选择
+	With Show Options on: the choices of the dialog are the options themselves, and next to a wall, furniture or a parked car they use it. Inside a car, with its options shown, hold X or R for a seat, then choose; both stay seated afterwards. Off by default.	开启“显示选项”后，对话框中的选择就是选项本身，靠近墙壁、家具或停放的车辆时会使用它们。在车内且选项已显示时，按住 X 或 R 选座位，然后选择；结束后两人仍坐着。默认关闭。
+	Rhythm Minigame	节奏小游戏
+	Tap Left Shift or Cross/A. Stay in pink for 45 of 60 seconds to win. Success ends the scene after two bursts if Fluid Effect is on, or directly if off. Requires VISE. On by default.	连按 Left Shift 或 Cross/A。60 秒内有 45 秒保持在粉色区域即获胜。成功后，若开启“液体效果”，场景会在两次喷发后结束，否则直接结束。需要 VISE。默认开启。
+	Fluid Effect	液体效果
+	Hold the shortcut to emit fluid from the tip on male characters during scenes. Set its keyboard or controller shortcut in Keybinds. On by default.	场景中按住快捷键，让男性角色从顶端喷出液体。在“按键”中设置键盘或手柄快捷键。默认开启。
+	Refill Health And Focus	补满生命与专注
+	When a scene of 10 seconds or more ends, your own health and focus are filled. Not during missions. Off by default.	持续 10 秒以上的场景结束后，补满你自己的生命和专注。任务期间无效。默认关闭。
+	Name In The Dialog	对话框中的名字
+	The partner dialog shows the name of who it is about, and says Mandy only for Mandy. Off by default.	伴侣对话框会显示对方的名字，只有 Mandy 才显示 Mandy。默认关闭。
+	Pester Photos & App Icons	Pester 照片与应用图标
+	Show the pictures in mods/intimacy/pester and mods/intimacy/apps through VISE. Off by default.	通过 VISE 显示 mods/intimacy/pester 和 mods/intimacy/apps 中的图片。默认关闭。
+	Sharper Photos Of The Men	更清晰的男性照片
+	For Lucia: better photos of the men in Pester, and the same faces in Fappages. They come from your own copy of the game. Needs VISE and Pester Photos & App Icons.	Lucia 专用：Pester 中更清晰的男性照片，Fappages 中使用相同面孔。来自你自己的游戏文件。需要 VISE 和“Pester 照片与应用图标”。
+	Messages As Phone Notices	消息显示为手机通知
+	Lucia's clients and Jason's dates write to the phone, with their picture, and what you send is a balloon. Off: a small line on the screen, as for payments. Needs VISE. On by default.	Lucia 的客人和 Jason 的约会对象会发消息到手机并附头像，你发送的内容显示为气泡。关闭：像付款一样在屏幕上显示一行小字。需要 VISE。默认开启。
+	Contacts Write To You	联系人主动发消息
+	Every one or two days of the game, one of your contacts writes first. You answer in the chat. Never on a mission, in a scene, a chase or a talk, or with company. On by default.	每隔一两个游戏日，会有一位联系人先给你发消息。你在聊天中回复。任务、场景、追逐、谈话中或有人陪伴时不会出现。默认开启。
+	Strangers (Jason's Contacts)	Strangers（Jason 的联系人）
+	Save contacts after Jason flirts. Takes one portrait from the game window only. Stored on this PC, in the strangers folder. On by default. Turn off to hide them in Contacts and stop saving.	Jason 搭讪后保存联系人。只从游戏窗口截取一张头像，保存在本机的 strangers 文件夹。默认开启。关闭后会在联系人中隐藏并停止保存。
+	Delete All Strangers Contacts	删除所有 Strangers 联系人
+	Removes every saved contact and photo. Step right, wait a second, then step right again. Holding the button does nothing. Cannot be undone. The photo slots are free again after you restart the game.	删除所有已保存的联系人和照片。按右，等一秒，再按右。按住按钮无效。无法撤销。重启游戏后照片位置才会释放。
+	Rejection Chance	拒绝概率
+	Adjust how often club & street women reject Jason's flirting (Pester dating app matches NEVER reject).	调整俱乐部和街头女性拒绝 Jason 搭讪的频率（Pester 配对对象绝不会拒绝）。
+	Vibration	震动
+	Vibration strength (Off / Low / Medium / High) for thrust impacts, scene start, stage switches, and Flirt accepts across DualSense, Xbox, and Bluetooth controllers.	震动强度（关 / 低 / 中 / 高），用于冲击、场景开始、切换阶段和搭讪成功，支持 DualSense、Xbox 和蓝牙手柄。
+	Dismiss All Followers	遣散所有跟随者
+	Immediately dismiss your active companion and remove ALL NPC followers from the player's group.	立即遣散当前同伴，并将所有跟随的 NPC 移出玩家队伍。
+	Ready (Step Right to Dismiss)	就绪（按右遣散）
+	Dismissing All Followers...	正在遣散所有跟随者...
+	DualSense HD Haptics	DualSense 高清触觉反馈
+	Strength of 48 kHz DualSense USB voice-coil haptic feedback synced to scene rhythm and stage transitions.	DualSense USB 触觉反馈（48 kHz）的强度，与场景节奏和阶段切换同步。
+	DualSense Adaptive Triggers	DualSense 自适应扳机
+	Drives L2/R2 adaptive trigger feedback during active Intimacy scenes on PlayStation DualSense controllers.	场景进行时在 PlayStation DualSense 手柄上启用 L2/R2 自适应扳机反馈。
+	Animation Pack	动作包
+	Choose which drop-in animation pack from mods/intimacy/packs/ plays when a scene starts.	选择场景开始时播放 mods/intimacy/packs/ 中的哪个动作包。
+	MISSING! Extract mods/intimacy/packs/	缺失！请解压 mods/intimacy/packs/
+	{0} ({1} stages)	{0}（{1} 个阶段）
+	Show	显示
+	Shows only keyboard & mouse binds or only controller binds. Does not change presets or intimacy-keys.ini.	只显示键鼠按键或只显示手柄按键。不会更改预设或 intimacy-keys.ini。
+	Keyboard & Mouse	键盘与鼠标
+	Preset	预设
+	Switch all VISF keyboard & mouse binds at once (Default Full KB, TKL/60% without Numpad, VODKA-Safe without F7/F10). Custom (your keys) brings your own keys back.	一次切换所有 VISF 键鼠按键（默认全键盘，TKL/60% 无 Numpad，VODKA-Safe 不用 F7/F10）。“自定义（你的按键）”会恢复你自己的按键。
+	Switch all VISF controller binds at once (Standard L1/LB Actions & R1/RB Move, Swapped R1/RB Actions & L1/LB Move, or Custom in BBC Mod Manager). Supports Xbox and PlayStation DualSense.	一次切换所有 VISF 手柄按键（标准：L1/LB 动作、R1/RB 移动；互换：R1/RB 动作、L1/LB 移动；或在 BBC Mod Manager 中自定义）。支持 Xbox 和 PlayStation DualSense。
+	Standard (L1/LB Actions / R1/RB Move)	标准（L1/LB 动作 / R1/RB 移动）
+	Swapped (R1/RB Actions / L1/LB Move)	互换（R1/RB 动作 / L1/LB 移动）
+	Custom (intimacy-keys.ini)	自定义（intimacy-keys.ini）
+	Spend Time	共度时光
+	Optional custom controller combo for 'Spend Time With Mandy / Escort' at a safehouse.	可选的手柄组合键，用于在安全屋与 Mandy 或伴游共度时光。
+	Dismiss Partner	让伴侣离开
+	Optional custom controller combo to Send Mandy / Escort Home anytime during a hangout.	可选的手柄组合键，随时让 Mandy 或伴游回家。
+	Quick Start	快速开始
+	Starts a scene at once with Mandy, or whoever is close, without asking.	立即与 Mandy 或附近的人开始场景，不再询问。
+	End Scene	结束场景
+	Ends the scene and restores outfits and camera.	结束场景并恢复服装和镜头。
+	Next Stage	下一阶段
+	Goes to the next animation stage.	进入动作的下一阶段。
+	Previous Stage	上一阶段
+	Goes back to the previous animation stage.	回到动作的上一阶段。
+	Speed Up	加速
+	Increases scene playback speed.	提高场景播放速度。
+	Speed Down	减速
+	Decreases scene playback speed.	降低场景播放速度。
+	Cycle Camera	切换镜头
+	Cycles Orbit / POV / Close-Up camera angles.	在环绕 / 视角 / 特写镜头间切换。
+	Hold during a scene to trigger Fluid Effect manually. Release to stop. Use the button without the shoulder modifiers.	场景中按住可手动触发液体效果，松开停止。使用该按钮时不要按肩键。
+	Cycle Outfit	切换服装
+	Cycles Bikini / Top Off / Full Nude / Original Outfits.	在比基尼 / 脱去上衣 / 全裸 / 原来服装间切换。
+	Next Pack	下一动作包
+	Jumps to the next animation pack mid-scene.	在场景中跳到下一个动作包。
+	Previous Pack	上一动作包
+	Jumps to the previous animation pack mid-scene.	在场景中跳到上一个动作包。
+	Move Scene (Hold)	移动场景（按住）
+	Controller button held with sticks/D-pad to move, lift, and rotate the whole scene.	按住此手柄按钮并配合摇杆/D-pad，可移动、升降和旋转整个场景。
+	First Option	第一个选项
+	Controller button for the first option on the person you focus on, with 'Choose Without A Dialog'.	对你注视的人使用第一个选项的手柄按钮，需开启“不用对话框选择”。
+	Second Option	第二个选项
+	Controller button for the second option on the person you focus on, with 'Choose Without A Dialog'.	对你注视的人使用第二个选项的手柄按钮，需开启“不用对话框选择”。
+	Send Home (Hold)	送回家（按住）
+	Controller button held for one second for 'Send Home' on the person you focus on, with 'Choose Without A Dialog'.	按住此手柄按钮一秒，可让你注视的人“送回家”，需开启“不用对话框选择”。
+	Native keycap KB+M bind (e.g. Game Prompt F, E, Ctrl+E, Q+E) for 'Spend Time With Mandy / Escort' at a safehouse.	带游戏图标的键鼠按键（如 Game Prompt F、E、Ctrl+E、Q+E），用于在安全屋与 Mandy 或伴游共度时光。
+	Native keycap KB+M bind (e.g. Game Prompt Space, Ctrl+R, Shift+R, Q+R) to Send Mandy / Escort Home.	带游戏图标的键鼠按键（如 Game Prompt Space、Ctrl+R、Shift+R、Q+R），用于让 Mandy 或伴游回家。
+	Optional KB+M modifier (Alt, Ctrl, Shift, RMB, Mouse4/5) held with WASD / E / Q + mouse drag to move, lift, and rotate the whole scene.	可选修饰键（Alt、Ctrl、Shift、RMB、Mouse4/5），按住并配合 WASD / E / Q 和鼠标拖动，可移动、升降和旋转整个场景。
+	Reset Position	重置位置
+	Puts whoever you are moving back in place, and deletes the position saved for them in that animation.	将正在移动的角色放回原位，并删除为该动作保存的位置。
+	Erection Up	勃起角度向上
+	Angles male genital pose upward during active scenes.	场景进行时让阴茎角度向上。
+	Erection Down	勃起角度向下
+	Angles male genital pose downward during active scenes.	场景进行时让阴茎角度向下。
+	Choose Who To Move	选择移动谁
+	Key to choose who the position keys move: both, you or your partner.	选择位置按键移动谁：两人、你或你的伴侣。
+	Move Left	向左移动
+	Key to move the scene, or whoever is chosen, to the left.	将场景或所选的人向左移动。
+	Move Right	向右移动
+	Key to move the scene, or whoever is chosen, to the right.	将场景或所选的人向右移动。
+	Move Forward	向前移动
+	Key to move the scene, or whoever is chosen, forward.	将场景或所选的人向前移动。
+	Move Back	向后移动
+	Key to move the scene, or whoever is chosen, back.	将场景或所选的人向后移动。
+	Move Up	向上移动
+	Key to move the scene, or whoever is chosen, up.	将场景或所选的人向上移动。
+	Move Down	向下移动
+	Key to move the scene, or whoever is chosen, down.	将场景或所选的人向下移动。
+	Rotate Left	向左旋转
+	Key to turn the scene, or whoever is chosen, to the left.	将场景或所选的人向左旋转。
+	Rotate Right	向右旋转
+	Key to turn the scene, or whoever is chosen, to the right.	将场景或所选的人向右旋转。
+	Look Left	向左看
+	Key held to turn the scene camera to the left. The mouse does it too.	按住可将场景镜头转向左侧。鼠标也可以。
+	Look Right	向右看
+	Key held to turn the scene camera to the right. The mouse does it too.	按住可将场景镜头转向右侧。鼠标也可以。
+	Look Up	向上看
+	Key held to raise the scene camera. The mouse does it too.	按住可升高场景镜头。鼠标也可以。
+	Look Down	向下看
+	Key held to lower the scene camera. The mouse does it too.	按住可降低场景镜头。鼠标也可以。
+	Zoom In	拉近
+	Key held to bring the scene camera closer. The mouse wheel does it too.	按住可拉近场景镜头。鼠标滚轮也可以。
+	Zoom Out	拉远
+	Key held to take the scene camera away. The mouse wheel does it too.	按住可拉远场景镜头。鼠标滚轮也可以。
+	Hide / Show Controls	隐藏 / 显示操作
+	Key to fold the scene controls panel into one line and back.	将场景操作面板折叠成一行，再按展开。
+	Hide / Show Car Options	隐藏 / 显示车内选项
+	Shows the options inside a parked car, and hides them again. Hidden until you show them. Only in a car. They stay as you leave them.	显示停放车辆内的选项，再按重新隐藏。默认隐藏，直到你将其显示。仅在车内有效，并保持你上次的设置。
+	Twerk / Stop Dancing	电臀舞 / 停止跳舞
+	Starts a twerk with empty hands, and stops a twerk or a dance on the pole. Without it, the option in the game's list still stops them.	双手空着时开始跳电臀舞，也可停止电臀舞或钢管舞。即使未设置按键，游戏列表中的选项仍可停止跳舞。
+	Car Options	车内选项
+	The options inside a parked car are shown.	显示停放车辆内的选项。
+	Hide	隐藏
+	Show options	显示选项
+	Car options hidden. {key} shows them again.	车内选项已隐藏。按 {key} 重新显示。
+	Car options shown. {key} hides them.	车内选项已显示。按 {key} 隐藏。
+	Hold to emit fluid during a scene. Enable it in Scenes.	场景中按住可喷出液体。在“场景”中开启。
+	Key for 'Spend Time' or 'Flirt' on the person you focus on. Only keys the game has an icon for.	对你注视的人“共度时光”或“搭讪”的按键。仅限游戏有图标的按键。
+	Key for the second option on the person you focus on, with 'Choose Without A Dialog'. Only keys the game has an icon for.	对你注视的人使用第二个选项的按键，需开启“不用对话框选择”。仅限游戏有图标的按键。
+	Key held for one second for 'Send Home' on the person you focus on. Only keys the game has an icon for.	按住一秒，将你注视的人“送回家”。仅限游戏有图标的按键。
+	Off	关
+	Subtle	轻微
+	Medium	中
+	Strong	强
+	Low	低
+	High	高
+key	not set	未设置
+	Turns the whole mod on or off. {0!key}: start a scene at once with whoever is close. {1!key}: end it. Change them in Keybinds.	开启或关闭整个模组。{0}：立即与附近的人开始场景。{1}：结束场景。可在“按键”中更改。
+	Lucia, Mandy and Vicki can dance on stripper poles, and twerk anywhere on foot, with empty hands and outside missions. Twerk: {twerk!key}, or hold aim and press {focus!key}. Next to a pole: hold aim and press {pole!key}.	Lucia、Mandy 和 Vicki 可以跳钢管舞，步行、空手且不在任务中时可随处跳电臀舞。电臀舞：{twerk}，或持续瞄准并按 {focus}。在钢管旁：持续瞄准并按 {pole}。
+	Pose Jason's embedded MH_C_PenisBase..Tip bones upright during active scenes. {0!key}: angle up. {1!key}: angle down.	场景进行时让 Jason 的 MH_C_PenisBase..Tip 骨骼保持直立。{0}：角度向上。{1}：角度向下。
+	Hold the shortcut to emit fluid from the tip on male characters during scenes. On by default. Keyboard shortcut: {shortcut!key}. Controller: {0!key}. Change either in Keybinds.	场景中按住快捷键，让男性角色从顶端喷出液体。默认开启。键盘快捷键：{shortcut}。手柄：{0}。均可在“按键”中更改。
+	Change between Free Orbit, Jason POV, Mandy POV and Close-Up cameras during scenes. Key: {0!key}.	在场景中切换自由环绕、Jason 视角、Mandy 视角和特写镜头。按键：{0}。
+	General	常规
+	MOD	模组
+	CONTROLLER FEEDBACK	手柄反馈
+	Dates	约会
+	FLIRTING	搭讪
+	WHEN YOU AIM AT SOMEONE	瞄准某人时
+	AT HOME	在家中
+	COMPANIONS	同伴
+	Jobs	工作
+	LUCIA'S JOBS	LUCIA 的工作
+	Phone	手机
+	CONTACTS	联系人
+	NOTICES	通知
+	PICTURES	图片
+	CLEAN UP	清理
+	Scenes	场景
+	ANIMATION	动画
+	BODIES	身体
+	ON SCREEN	屏幕显示
+	AFTER A SCENE	场景结束后
+	Keybinds	按键
+	DEVICE	设备
+	KEYBOARD & MOUSE	键盘与鼠标
+	CONTROLLER	手柄
+	OUTSIDE A SCENE	场景之外
+	DURING A SCENE	场景进行时
+	CAMERA	镜头
+	MOVE THE SCENE	移动场景
+	Move Scene	移动场景
+	Default (Full KB)	默认（全键盘）
+	TKL / 60% (No Numpad)	TKL / 60%（无 Numpad）
+	VODKA-Safe (No F7/F10)	VODKA-Safe（不用 F7/F10）
+	Custom (your keys)	自定义（你的按键）
+key	Game Prompt (Default)	Game Prompt（默认）
+key	Custom ({0})	自定义（{0}）
+key	{name!key} - ALSO {0!}	{name} - 同时用于 {0}
+	On	开
+	CONTROLLER KEYBINDS	手柄按键
+	KEYBOARD & MOUSE KEYBINDS	键鼠按键
+	OTHER	其他
+	Game Camera	游戏镜头
+	Scene Free Orbit	场景自由环绕
+	Jason POV	Jason 视角
+	Partner POV	伴侣视角
+	Mandy POV	Mandy 视角
+	Cinematic Close-Up	电影特写
+	\n{name} (pack {at}/{of})	\n{name}（动作包 {at}/{of}）
+	Whole Scene (Both)	整个场景（两人）
+	Second Partner	第二位伴侣
+	Player (Lucia)	玩家（Lucia）
+	Partner	伴侣
+	Player (Jason)	玩家（Jason）
+	Whole Scene (All Three)	整个场景（三人）
+	Moving: {lbl!}	正在移动：{lbl}
+	The group changed. Choose again.	成员有变化。请重新选择。
+	No room for three here. Try a bed or open floor.	这里容不下三个人。试试床或空地。
+	For three people, use a bed or clear ground.	三个人请使用床或空地。
+	Wait for the previous scene to finish.	请等上一个场景结束。
+	No '{want}' animations in mods\\intimacy\\packs	mods\\intimacy\\packs 中没有 '{want}' 动作
+	No animations found. Copy mods\\intimacy\\packs again.	未找到动作。请重新复制 mods\\intimacy\\packs。
+	Scene ended	场景已结束
+	{companion_name} POV	{companion_name} 视角
+	Lucia POV	Lucia 视角
+	Position reset	位置已重置
+	Nobody within 8 m	8 米内没有人
+	Ending scene...	正在结束场景...
+	Speed: {0}x	速度：{0}x
+	Camera: {lbl!}	镜头：{lbl}
+	Keep Outfits	保留服装
+	Original Outfits	原来的服装
+	Top Off	脱去上衣
+	Completely Nude	全裸
+	Mandy's Bikini	Mandy 的比基尼
+	Partner's Outfit	伴侣的服装
+	Scene position reset	场景位置已重置
+	Actor position reset	角色位置已重置
+	Moving: Both	移动：两人
+	Moving: You	移动：你
+	Moving: Partner	移动：伴侣
+	Moving: Third	移动：第三人
+	Moving: All	移动：全部
+	Show controls	显示操作
+	SCENE	场景
+	Next / previous stage	下 / 上一阶段
+	Next / previous animation	下 / 上一动作
+	Faster / slower	加速 / 减速
+	Change outfit	切换服装
+	Fluid	液体
+	End scene	结束场景
+	Zoom in / out	拉近 / 拉远
+	Zoom in	拉近
+	Zoom out	拉远
+	VIEW	视角
+	Change camera	切换镜头
+	Look	查看
+	Choose who to move	选择移动谁
+	Move	移动
+	PLACE	位置
+	Up / down	上 / 下
+	Rotate	旋转
+	Reset position	重置位置
+	Angle down / up	角度下 / 上
+	Hide controls	隐藏操作
+	Look (or mouse)	查看（或鼠标）
+	Zoom (or wheel)	缩放（或滚轮）
+	Left / right	左 / 右
+	Forward / back	前 / 后
+	Hold + WASD: move both	按住 + WASD：移动两人
+	Hold + WASD: move all	按住 + WASD：移动全部
+	Next Animation	下一动作
+	{label!} (hold {m})	{label}（按住 {m}）
+	TAP LEFT SHIFT	连按 LEFT SHIFT
+	TAP CROSS / A	连按 CROSS / A
+	TIME LEFT	剩余时间
+	IN RANGE	在区间内
+	GOAL 75%	目标 75%
+	SUCCESS	成功
+	TRY AGAIN	再试一次
+	TAP CROSS	连按 CROSS
+	TAP A	连按 A
+	2 / SEC	2 次 / 秒
+	3 / SEC	3 次 / 秒
+	4 / SEC	4 次 / 秒
+	SHE'S INTO YOU	她对你有意思
+	Bed	床
+	Couch	沙发
+	Chair	椅子
+	Table	桌子
+	Counter	台面
+	Wall	墙壁
+	Front Seat	前座
+	Backseat	后座
+	Car Hood	引擎盖
+	Car Trunk	后备箱
+	Car Side	车侧
+	Truck Bed	货车车斗
+	Have Sex (Her Outfit)	做爱（穿她的衣服）
+	Have Sex (Keep Outfits)	做爱（穿着衣服）
+	Have Sex (Her Bikini)	做爱（穿她的比基尼）
+	Have Sex (Completely Nude)	做爱（全裸）
+	Not Now	现在不
+	How do you want to spend time together?	你们想怎样共度时光？
+	Have Sex (Nude)	做爱（裸体）
+	How do you want to spend time with {a} and {b}?	你想怎样和 {a}、{b} 共度时光？
+	How do you want to spend time with both of them?	你想怎样和他们两人共度时光？
+	What do you want to do with {name}?	你想和 {name} 做什么？
+	Send Home	送回家
+	Mandy leans in close at your place. How do you want to spend time with her?	Mandy 在你家里靠近你。你想怎样和她共度时光？
+	{display_name} leans in close at your place. How do you want to spend time with {pronoun!word}?	{display_name} 在你家里靠近你。你想怎样和{pronoun}共度时光？
+	The driver rolls down his window and asks what you're offering. Set your rate:	司机摇下车窗，问你提供什么服务。开个价：
+	Car Session (Keep Outfit) - ${keep_outfit_usd}	车内服务（穿着衣服）- ${keep_outfit_usd}
+	Car Session (Naked) - ${naked_usd}	车内服务（裸体）- ${naked_usd}
+	Wave Him Off	打发他走
+	She catches your eye across the club floor. How do you make your move?	你们在俱乐部里隔着人群对上了眼。你要怎么出手？
+	Smooth Line — Offer a Drink & Invite Her Out	温柔搭话 — 请她喝一杯并约她出去
+	Bold Move — Ask to Take Her Straight Home	大胆出击 — 直接邀她回家
+	You catch her eye on the street. Shoot your shot:	你在街上引起了她的注意。试试看：
+	Smooth Compliment — Spit Game & Invite Her	温柔赞美 — 展开攻势并邀请她
+	Bold Move — Invite Her Straight Back to Yours	大胆出击 — 直接邀她去你家
+	Walk Away	走开
+	Ready to clock in for your stripper shift? Choose your stage outfit:	准备好开始脱衣舞娘的班了吗？选择登台服装：
+	Clock In (Stage Lingerie)	上班（舞台内衣）
+	Clock In (Keep Current Outfit)	上班（保持当前服装）
+	Invite this patron to a VIP booth? Set your offer:	邀请这位客人去 VIP 包间？开出你的价码：
+	Standard Lap Dance - ${lap_usd}	普通膝上舞 - ${lap_usd}
+	VIP Happy Ending - ${vip_usd}	VIP 特殊服务 - ${vip_usd}
+	Never Mind	算了
+	He's hooked on your dance. Take it further right here in the VIP booth?	他被你的舞迷住了。就在 VIP 包间里更进一步吗？
+	Offer Happy Ending (+${bonus_usd})	提供特殊服务（+${bonus_usd}）
+	Keep Dancing	继续跳舞
+	Current status: {status_summary!}. Choose your Fappages incall rates or pause incoming requests:	当前状态：{status_summary}。选择你的 Fappages 上门接待价格，或暂停接单：
+	Go Online — Standard Rates ($250-$450)	上线 — 标准价格（$250-$450）
+	Go Online — VIP Rates ($400-$750)	上线 — VIP 价格（$400-$750）
+	Pause My Listing (Offline)	暂停我的广告（离线）
+	Full VIP Session — VISF (+${upsell_usd} Upsell)	全套 VIP 服务 — VISF（加价 +${upsell_usd}）
+	Full VIP Session — VISF (+${rate_usd})	全套 VIP 服务 — VISF（+${rate_usd}）
+	Give Private Lap Dance (Bonus Show)	给他跳私人膝上舞（额外表演）
+	Give Private Lap Dance (+${rate_usd})	给他跳私人膝上舞（+${rate_usd}）
+	{client_name} is ready on your couch. Give him a private lap dance or jump straight into a full VIP session:	{client_name} 已在你的沙发上准备好了。给他跳私人膝上舞，或直接开始全套 VIP 服务：
+	Private Twerk & Strip Show (+3D Tips)	私人电臀舞与脱衣秀（+3D 小费）
+	Private Twerk & Strip Show (+${rate_usd} + Tips)	私人电臀舞与脱衣秀（+${rate_usd} + 小费）
+	{client_name} is ready for a private show at your place. Twerk & strip for cash tips, or start a full VIP session:	{client_name} 准备好在你家看私人表演了。跳电臀舞和脱衣舞赚小费，或开始全套 VIP 服务：
+	Smooth Flirt	温柔搭讪
+	Bold Invite Home	大胆邀她回家
+	Flirt	搭讪
+	Send Home (hold)	送回家（按住）
+	Back	返回
+	Use {0!} (hold)	使用{0}（按住）
+	Twerk	电臀舞
+	Move (hold {held} + sticks)	移动（按住 {held} + 摇杆）
+	Press again to remove	再按一次删除
+	Remove	删除
+	Press again to remove {0}	再按一次删除 {0}
+	Spend Time With Mandy	与 Mandy 共度时光
+	Send Mandy Home	让 Mandy 回家
+	Text to Book	发消息预约
+	Use Bed with Mandy	与 Mandy 使用床
+	Use Front Seat with Mandy	与 Mandy 使用前座
+	Use Backseat with Mandy	与 Mandy 使用后座
+	Dance on Pole	跳钢管舞
+	Strip / Restore Outfit	脱下 / 恢复服装
+	Stop Dancing	停止跳舞
+	Use Furniture	使用家具
+	Use Car	使用车辆
+	Use Backseat	使用后座
+	Scene	场景
+	Hey, are you free tonight?	嘿，今晚有空吗？
+	Fappages: {0} is interested	Fappages：{0} 有兴趣
+	I was thinking about the day we met. Want to hang out?	我在想我们认识的那天。要出来玩吗？
+	I'm bored at home. Want to do something?	我在家好无聊。想做点什么吗？
+	What are you up to? I could use some company.	你在干嘛？我想有人陪陪。
+	Hey Jason. What are you doing tonight?	嘿 Jason。今晚干嘛呢？
+	It's too quiet over here. Want to hang out?	我这边太安静了。要出来玩吗？
+	Jason, are you free? I could use some company.	Jason，有空吗？我想有人陪陪。
+	Hey, we matched on Pester. Are you free tonight?	嘿，我们在 Pester 上配对了。今晚有空吗？
+	Hi from Pester. Want to meet up?	我是 Pester 上的。要见个面吗？
+	So, we matched. Feel like going out?	我们配对了呢。想出去玩吗？
+	Hey Lucia. Are you free tonight?	嘿 Lucia。今晚有空吗？
+	Lucia, what are you up to? Let's hang out.	Lucia，你在干嘛？出来玩吧。
+	Quiet night here. Want to come by?	我这边今晚很安静。要过来吗？
+	You already have two people with you.	你身边已经有两个人了。
+	{name} is already with you.	{name} 已经和你在一起了。
+	Send {who!} home first.	请先让 {who} 回家。
+	No scenes for three men. {name} was not invited.	没有三名男性的场景。未邀请 {name}。
+	No scenes for this group. {name} was not invited.	没有适合这组人的场景。未邀请 {name}。
+	The animations for this trio are not installed.	未安装适合这个三人组合的动作。
+	Bring both of them closer.	让他们两人靠近些。
+	Hold {hold} + sticks to move	按住 {hold} + 摇杆移动
+	{y}: next move, {x}: strip, {b}: stop	{y}：下一动作，{x}：脱衣，{b}：停止
+	{y}: next dance, {x}: strip, {b}: finish	{y}：下一支舞，{x}：脱衣，{b}：结束
+	{y}: next style, {x}: strip, {b}: stop	{y}：下一风格，{x}：脱衣，{b}：停止
+	{y}: next move, {x}: VIP or strip, {b}: finish	{y}：下一动作，{x}：VIP 或脱衣，{b}：结束
+	{y}: negotiate, {x}: wave him off	{y}：谈价，{x}：打发他走
+	Not during a mission.	任务期间不可用。
+	Her clothes did not come back. She is going home.	她的衣服没能恢复。她要回家了。
+	Press once to choose, again to text	按一次选择，再按一次发消息
+	{club}  •  {0} of {AD_COUNT}	{club}  •  第 {0} 个，共 {AD_COUNT} 个
+	Message {0} on WhatUp!	在 WhatUp! 上给 {0} 发消息
+a_jason	Hey, are you free tonight?	嘿，今晚有空吗？
+	She's into you — she's leaving the club with you! Take her back to your place.	她对你有意思，要跟你离开俱乐部！带她回你家吧。
+	Smooth work! She's following you out of the club — head to your car or crib.	干得漂亮！她跟着你走出俱乐部了，去你的车或家里吧。
+	You charmed her right off the floor — lead her outside and take her home.	你在舞池就迷倒了她，带她出去，回家吧。
+	Smooth rizz! She's coming with you — take her back to your place (or find a quiet car/wall).	撩得漂亮！她跟你走了，带她回你家（或找辆安静的车、一面墙）。
+	She's all yours — lead her to your car and head back to your crib.	她是你的了，带她上车回家吧。
+	Clean pickup! She's following you now — GPS set to your nearest safehouse.	轻松拿下！她现在跟着你，GPS 已设到最近的安全屋。
+	"Not tonight, honey. Save the lines for someone else."	"今晚不行，亲爱的。这些台词留给别人吧。"
+	She rolls her eyes and waves you off across the club floor.	她翻了个白眼，隔着舞池挥手让你走开。
+	"Nice try, big guy. I'm not leaving the club with you."	"想得美，大个子。我不会跟你离开俱乐部的。"
+	Rejected! She laughs you off and turns back to the music.	被拒绝了！她笑了笑，转身继续听音乐。
+	"Keep walking, pal. Not interested."	"继续走你的，哥们。没兴趣。"
+	She scoffs, shakes her head, and brushes right past you.	她哼了一声，摇摇头，径直从你身边走过。
+	"Seriously? Try that line on someone else."	"认真的？这话去跟别人说吧。"
+	Curved! She waves you off and keeps moving down the block.	碰钉子了！她挥手打发你，继续往前走。
+	"In your dreams, creep! Get lost!"	"做梦吧，变态！滚开！"
+	She flips you off and walks straight away.	她对你竖了个中指，扬长而去。
+	"Way too forward. Back off!"	"太直接了。离我远点！"
+	"Wow. Try that again, slower."	"哇。再来一次，慢一点。"
+	"Straight to that? You'll have to do better."	"上来就这样？你得表现好点。"
+	"Cute. But it's not going to be that easy."	"挺可爱。不过没那么容易。"
+	"Hm. Not sold yet. What else you got?"	"嗯。还没说服我。还有什么招？"
+	"That line? Really? Okay, talk to me."	"就这句？真的？好吧，跟我聊聊。"
+	She smiles. That landed.	她笑了。说到点子上了。
+	She laughs. Keep going.	她笑出声来。继续。
+	She steps a little closer.	她靠近了一点。
+	She looks away. Wrong move.	她移开了视线。这步走错了。
+	"Uh... okay." That didn't land.	"呃……好吧。" 没起作用。
+	She checks her phone. You're losing her.	她看了看手机。你快失去她了。
+	"Let me guess, you say that to every girl out here."	"让我猜猜，你对每个女孩都这么说。"
+	"Only the ones who'd call me out on it."	"只对会当面拆穿我的人说。"
+	"Yeah, and it usually works."	"对，而且通常管用。"
+	"I've had a really long day. I'm not in the mood for games."	"我今天累坏了，没心情玩把戏。"
+	"Fair. Want to tell me about it?"	"理解。想跟我说说吗？"
+	"Come on, smile a little."	"来嘛，笑一个。"
+	"So what do you even do?" She sounds actually curious.	"那你是做什么的？" 她听起来是真的好奇。
+	"Odd jobs. Nothing I'd brag about."	"打打零工，没什么好吹的。"
+	"I'm kind of a big deal around here."	"我在这一带可是个人物。"
+	"Okay, make me laugh. You've got one shot."	"好，逗我笑。你只有一次机会。"
+	"I practiced this in the mirror. It went better there."	"我对着镜子练过。那次发挥更好。"
+	"I'm not really the funny type."	"我不太会搞笑。"
+	She looks you up and down. "You always dress like that?"	她上下打量你。"你一直这么穿？"
+	"This is me making an effort."	"这已经是我用心打扮过的了。"
+	"You're one to talk."	"你还说我呢。"
+	"My friends are waiting for me, you know."	"我朋友还在等我呢。"
+	"Then I'll be quick. One minute, and you decide."	"那我长话短说。一分钟，然后你决定。"
+	"Forget them, they can wait."	"别管她们，让她们等着。"
+	"My ex had that same confidence. Didn't end well."	"我前任也这么自信。结局不太好。"
+	"Then let's go slow. No pressure."	"那我们慢慢来。没压力。"
+	"Sounds like he couldn't handle you."	"听起来是他招架不住你。"
+	"I just moved here. I barely know the city."	"我刚搬来，还不熟悉这座城市。"
+	"What made you pick Vice City?"	"你为什么选了 Vice City？"
+	"It's easy. Just stick with me."	"很简单，跟着我就行。"
+	She tries not to smile. "You don't give up, do you?"	她忍着不笑。"你还真是不放弃啊？"
+	"Say the word and I'm gone. But you're smiling."	"你一句话我就走。可你在笑。"
+	"Never. I always get what I want."	"绝不。我想要的总能得到。"
+	"I like people who do crazy stuff. You look kind of safe."	"我喜欢做疯狂事的人。你看起来有点乖。"
+	"Give me a day and I'll ruin that opinion."	"给我一天，我就能毁掉这个印象。"
+	"Safe is good. I'm in bed by ten."	"乖点好。我十点就上床睡觉。"
+	"I hate when guys only talk about themselves."	"我最讨厌男人只聊自己。"
+	"Then your turn. What are you into?"	"那轮到你了。你喜欢什么？"
+	"Same. Like this one time, I..."	"我也是。比如有一次，我……"
+	"You seem nervous." She says it kindly.	"你好像很紧张。" 她温柔地说。
+	"A little. You're kind of intimidating."	"有一点。你有点让人紧张。"
+	"Me? Nervous? Please."	"我？紧张？拜托。"
+	Normal (40% Club / 50% Street Reject)	普通（拒绝：俱乐部 40% / 街头 50%）
+	Easy (20% Club / 25% Street Reject)	简单（拒绝：俱乐部 20% / 街头 25%）
+	Hard (60% Club / 70% Street Reject)	困难（拒绝：俱乐部 60% / 街头 70%）
+	Always Yes (0% Rejection)	总是同意（拒绝：0%）
+	She said yes, but you lost her. She isn't following you.	她答应了，但你把她跟丢了。她没有跟着你。
+	The talk can't be shown right now.	现在无法显示对话。
+	Flirt ({club})	搭讪（{club}）
+	Vice City Date	Vice City 约会对象
+	Club Date	俱乐部约会对象
+	See you at your place in Crosstown.	Crosstown 你家见。
+	{n} will meet you at your place (+${usd})	{n} 会到你家见你（+${usd}）
+	outside {0}	{0} 外面
+	outside the spot where we met	我们认识的地方
+	at my place in Key Lento	Key Lento 我家
+	at my houseboat on the bay	海湾我的船屋
+	I'm {mine!}. Come pick me up.	我在{mine}。来接我吧。
+	Pick up {n} at {short!}	去接 {n}：{short}
+	her place	她家
+	his houseboat	他的船屋
+	Sorry, can't make it. Try me again later.	抱歉，来不了。晚点再找我吧。
+	{n} can't make it. Try again	{n} 来不了。再试一次
+	Sorry, I can't make it tonight.	抱歉，今晚来不了。
+	{n} can't make it. Try someone else	{n} 来不了。找别人试试
+	I just got to your place.	我刚到你家。
+	{n} is at your place (+${usd})	{n} 到你家了（+${usd}）
+	I'm at your place, coming in.	我到你家了，这就进来。
+	{n} is at your place, coming in	{n} 到你家了，正要进来
+	Just pulled up outside your place.	我刚到你家外面。
+	{n} just pulled up outside	{n} 刚到外面
+	I'm here.	我到了。
+	{n} is here (+${usd})	{n} 到了（+${usd}）
+	I'm outside with you. Let's go in.	我在外面跟你一起。我们进去吧。
+	Take {n} inside (+${usd})	带 {n} 进屋（+${usd}）
+	There you are. Let's go to your place.	你来啦。去你家吧。
+	Take {n} back to your place	带 {n} 回你家
+	Where did you go? I'm heading home.	你去哪了？我回家了。
+	You left {n} behind	你把 {n} 丢下了
+	That was great. See you soon.	太棒了。回头见。
+	{n} left happy	{n} 满意地离开了
+	Heading home. Another time.	我回家了。下次吧。
+	{n} went home	{n} 回家了
+	Heading home. Text me anytime.	我回家了。随时给我发消息。
+	{n} is heading home	{n} 正在回家
+	the spot where you met	你们认识的地方
+	You paid {n} ${usd}. She's heading home	你付了 {n} ${usd}。她要回家了
+	You paid {n} ${usd}. He's heading home	你付了 {n} ${usd}。他要回家了
+	Jason's Place	Jason 的家
+	Your Place	你的家
+	Check your companions and try again.	请检查你的同伴后重试。
+	Cannot invite anyone right now.	现在无法邀请任何人。
+	the club	俱乐部
+	Send {0} Home	让 {0} 回家
+	Use {0!} with {label}	使用{0}（与 {label}）
+	Entertain {0} (Dance / VIP)	招待 {0}（跳舞 / VIP）
+	Spend Time With {label}	与 {label} 共度时光
+	No followers to dismiss	没有可遣散的跟随者
+	1 follower dismissed	已遣散 1 名跟随者
+	Follow the ~COLOR_MISSION_SIDE~client~s~ back to his car and get in.	跟着~COLOR_MISSION_SIDE~客人~s~回到他的车并上车。
+	Deal: ${rate}, naked. Follow him to his car	成交：${rate}，裸体。跟他去车上
+	Deal: ${rate}, outfit on. Follow him to his car	成交：${rate}，穿着衣服。跟他去车上
+	Twerk by the street to attract a ~COLOR_MISSION_SIDE~client~s~.	在路边跳电臀舞，吸引~COLOR_MISSION_SIDE~客人~s~。
+	Wait for a guy to pull up	等一个男人停车
+	Stage outfit on	已穿上舞台服装
+	Outfit on	已穿上衣服
+	Top off	已脱上衣
+	Naked	裸体
+	Client	客人
+	A ~COLOR_MISSION_SIDE~client~s~ noticed you. Wait for him to pull over.	有个~COLOR_MISSION_SIDE~客人~s~注意到你了。等他停车。
+	A guy is pulling over	有个男人正在停车
+	A ~COLOR_MISSION_SIDE~client~s~ pulled over and is walking over to you.	有个~COLOR_MISSION_SIDE~客人~s~停好车，正朝你走来。
+	He's walking over to you	他正朝你走来
+	Talk to the ~COLOR_MISSION_SIDE~client~s~ to negotiate.	和~COLOR_MISSION_SIDE~客人~s~谈价。
+	He's ready to talk	他准备好谈了
+	Drive to a ~COLOR_MISSION_SIDE~secluded spot~s~ and park.	开到~COLOR_MISSION_SIDE~僻静处~s~停车。
+	Ride with the ~COLOR_MISSION_SIDE~client~s~ to a secluded spot.	和~COLOR_MISSION_SIDE~客人~s~一起坐车去僻静处。
+	Parking for your session...	正在停车准备服务...
+	Start inside the car, or step out and lead the ~COLOR_MISSION_SIDE~client~s~ to a spot (hood, wall, or street).	在车内开始，或下车带~COLOR_MISSION_SIDE~客人~s~去别处（引擎盖、墙边或街上）。
+	Start in the car, or step out with him	在车里开始，或和他下车
+	Lead the ~COLOR_MISSION_SIDE~client~s~ to the car hood, a wall, or any street spot.	带~COLOR_MISSION_SIDE~客人~s~到引擎盖、墙边或街上任意处。
+	You called it off	你取消了
+	Next Pole Move	下一个钢管动作
+	Strip Top	脱上衣
+	Strip Naked	脱光
+	Put Outfit Back On	穿回衣服
+	Next Dance Style	下一种舞蹈风格
+	Finish Show	结束表演
+	Dance on Pole for Client	为客人跳钢管舞
+	Negotiate with Client	与客人谈价
+	Wave Client Off	打发客人走
+	Get In Passenger Seat	坐上副驾驶
+	Tell Client to Park Here	让客人在这里停车
+	Truck Bed with Client	与客人在货车车斗
+	Backseat with Client	与客人在后座
+	Front Seat with Client	与客人在前座
+	Use Car Hood with Client	与客人使用引擎盖
+	Use Car Trunk with Client	与客人使用后备箱
+	Use Truck Bed with Client	与客人使用货车车斗
+	Use Car Side with Client	与客人使用车侧
+	Use Wall with Client	与客人使用墙壁
+	Use Bed with Client	与客人使用床
+	Use Couch with Client	与客人使用沙发
+	Use Chair with Client	与客人使用椅子
+	Use Table with Client	与客人使用桌子
+	Use Counter with Client	与客人使用台面
+	Start with Client	与客人开始
+	Cancel & Send Client Away	取消并让客人离开
+	Next Twerk Style	下一种电臀舞风格
+	Stop Twerking	停止电臀舞
+	{0} is pulling over	{0} 正在停车
+	Client paid you ${amt} (cash ${cash})	客人付了你 ${amt}（现金 ${cash}）
+	Front Lap Dance	正面膝上舞
+	Front Tease Flourish	正面挑逗
+	Rear Lap Grind	背面扭臀
+	Rear Twerk Flourish	背面电臀
+	On-Top Straddle	跨坐
+	On-Top Flourish	跨坐花式
+	VIP Hands-On Tease	VIP 触摸挑逗
+	Next Lap Move	下一个膝上舞动作
+	VIP Happy Ending / Strip	VIP 特殊服务 / 脱衣
+	Finish Dance	结束跳舞
+	Finish Dance (Collect Cash)	结束跳舞（收钱）
+	Give your ~COLOR_MISSION_SIDE~client~s~ a private lap dance, or upsell a ~COLOR_MONEY~VIP Happy Ending~s~.	给你的~COLOR_MISSION_SIDE~客人~s~跳私人膝上舞，或推销~COLOR_MONEY~VIP 特殊服务~s~。
+	You're in the ~COLOR_MISSION_SIDE~private VIP booth~s~. You can ~COLOR_MISSION_SIDE~leave the booth~s~ and return to the club floor.	你在~COLOR_MISSION_SIDE~私人 VIP 包间~s~。你可以~COLOR_MISSION_SIDE~离开包间~s~，回到俱乐部大厅。
+	Work the ~COLOR_MISSION_SIDE~stage pole~s~ for tips or invite a patron to a ~COLOR_MISSION_SIDE~private dance~s~.	在~COLOR_MISSION_SIDE~舞台钢管~s~上赚小费，或邀请客人看~COLOR_MISSION_SIDE~私人舞蹈~s~。
+	Tip +${usd} (shift ${shift}, cash ${cash})	小费 +${usd}（本班 ${shift}，现金 ${cash}）
+	{what!}: +${usd} (cash ${cash})	{what}：+${usd}（现金 ${cash}）
+	Lap dance	膝上舞
+	Jump onto the ~COLOR_MISSION_SIDE~stage~s~ to work the pole for tips, or invite a patron to a ~COLOR_MISSION_SIDE~private dance~s~.	跳上~COLOR_MISSION_SIDE~舞台~s~跳钢管舞赚小费，或邀请客人看~COLOR_MISSION_SIDE~私人舞蹈~s~。
+	Shift started: {vname}	开始上班：{vname}
+	VIP Happy Ending (${0})	VIP 特殊服务（${0}）
+	Lap Dance (${0})	膝上舞（${0}）
+	No free VIP booth nearby	附近没有空的 VIP 包间
+	Perform on the ~COLOR_MISSION_SIDE~stage pole~s~ to hype the crowd and earn ~COLOR_MONEY~cash tips~s~.	在~COLOR_MISSION_SIDE~舞台钢管~s~上表演，炒热气氛并赚取~COLOR_MONEY~现金小费~s~。
+	Clock In (Strip Club)	上班（脱衣舞俱乐部）
+	Clock In at Jack of Hearts	在 Jack of Hearts 上班
+	Perform on Stage Pole	上台表演钢管舞
+	Clock Out	下班
+	Offer Private Dance	提供私人舞蹈
+	Leave Private Booth	离开私人包间
+	Another Private Dance	再来一支私人舞蹈
+	Strip Top (Topless)	脱上衣（上空）
+	Strip Completely Nude	全部脱光
+	Restore Outfit	恢复服装
+	Restore Stage Outfit	恢复舞台服装
+	Finish Dance (+$150)	结束跳舞（+$150）
+	Enjoy the ~COLOR_MISSION_SIDE~private lap dance~s~, or offer a ~COLOR_MONEY~VIP Happy Ending~s~.	享受~COLOR_MISSION_SIDE~私人膝上舞~s~，或提供~COLOR_MONEY~VIP 特殊服务~s~。
+	Back on the floor	回到大厅
+	Meet up with {name}?	和 {name} 见面？
+month	Jan	1月
+month	Feb	2月
+month	Mar	3月
+month	Apr	4月
+month	May	5月
+month	Jun	6月
+month	Jul	7月
+month	Aug	8月
+month	Sep	9月
+month	Oct	10月
+month	Nov	11月
+month	Dec	12月
+	Hey you! Wasn't sure you'd ever text me. What are you up to?	嘿！还以为你不会给我发消息呢。在干嘛？
+	Yeah, I'm free. Send me the address, I'm on my way!	有空呀。把地址发给我，我这就来！
+	Sure! Pick me up at the spot I sent you.	好啊！到我发你的地方接我。
+	Sure! I'm right where we met, come pick me up.	好啊！我就在我们认识的地方，来接我吧。
+	Could not read contacts. Your original file was left alone.	无法读取联系人。你的原始文件未被改动。
+	Your list is full. Remove a contact and restart to free space.	列表已满。删除一位联系人并重启以腾出空间。
+	Restart the game to reuse removed contacts' photo slots.	重启游戏后才能重新使用已删除联系人的照片位置。
+	Could not clear an old photo. Check the Strangers folder.	无法清除旧照片。请检查 Strangers 文件夹。
+	Could not read this outfit.	无法读取这套服装。
+	Could not save this contact. Check the Strangers folder.	无法保存此联系人。请检查 Strangers 文件夹。
+	{name} added to your contacts	{name} 已加入你的联系人
+	Could not clear the portrait. Contact kept.	无法清除头像。联系人已保留。
+	Picture cleared but the contact could not be removed.	照片已清除，但无法删除联系人。
+	{name} removed	{name} 已删除
+	No saved contacts.	没有已保存的联系人。
+	None Saved	没有保存
+	{n} Saved (Step Right)	已保存 {n} 个（按右）
+	List Cannot Be Read	无法读取列表
+	Step Right	按右
+	Sure? Step Right Again	确定吗？再按一次右
+	Deleting...	正在删除...
+	Could not delete the contacts. Nothing was removed.	无法删除联系人。未删除任何内容。
+	Could not save the list. No contact was removed.	无法保存列表。未删除任何联系人。
+	All contacts deleted	已删除所有联系人
+	his houseboat on the bay	他在海湾的船屋
+	No job tonight, Lucia. Come unwind with me.	今晚没活儿，Lucia。来和我放松一下吧。
+	Lucia. Everything's quiet on the bay tonight — text me if you want to forget the score for a while.	Lucia。今晚海湾很安静，想暂时忘掉那票活儿就给我发消息。
+	Come over to my place, Raul.	来我家吧，Raul。
+	Forget business tonight — want to come over to my place?	今晚别谈生意了，要来我家吗？
+	Say no more, chica. Heading straight to your place now.	不用多说，chica。这就去你家。
+	Swing by my houseboat on the bay — I'll be out front.	来海湾我的船屋，我在外面等。
+	VIP room's open whenever you wanna slide through ;)	VIP 房随时开着，想来就来 ;)
+	Lucia! Boobie got the club handled tonight — hit me up if you want some real Vice City company.	Lucia！今晚俱乐部有 Boobie 罩着，想要正宗的 Vice City 陪伴就找我。
+	Slide through to my place, Boobie.	来我家坐坐，Boobie。
+	Got the night free — wanna come spend it at my place?	今晚有空，要来我家过夜吗？
+	Say less mama — on my way to your door right now.	懂了，mama，这就到你家门口。
+	Pull up outside Jack of Hearts Crosstown — I'll step straight out.	把车停在 Jack of Hearts Crosstown 外面，我马上出来。
+	Studio's wrapped — hit me if you're up late.	录音室收工了，还没睡就找我。
+	Yo Lucia, just wrapped at the studio. If you need a break from the madness, text me.	哟 Lucia，刚在录音室收工。想从这些疯狂事里歇口气就给我发消息。
+	Come hang at my place, Dre'Quan.	来我家玩吧，Dre'Quan。
+	Definitely need a break — want to come over to mine?	确实需要歇歇，要来我家吗？
+	Bet. Heading straight over to your crib now ;)	成。这就直奔你家 ;)
+	Come scoop me outside Jack of Hearts Crosstown.	来 Jack of Hearts Crosstown 外面接我。
+	Keys are quiet tonight. Let's have a drink.	今晚 Keys 很安静。喝一杯吧。
+	Brian's Boatworks in Key Lento	Brian's Boatworks，Key Lento
+	Hey Lucia. Lori's out of town and the boatyard's locked up — text me if you want some company.	嘿 Lucia。Lori 出城了，船厂也锁了，想有人陪就给我发消息。
+	Come over to my place, Brian.	来我家吧，Brian。
+	Sounds good to me — want to come over to my place?	听起来不错，要来我家吗？
+	Grabbing a bottle and heading right up to your place.	带瓶酒，这就去你家。
+	Swing by Brian's Boatworks in Key Lento — I'll be out front.	来 Key Lento 的 Brian's Boatworks，我在外面等。
+	Off the scanners for once... wanna hang?	难得没守着扫描电台……出来玩吗？
+	Hey Lucia, finally stepped away from the radios. If you're bored, hit me up.	嘿 Lucia，终于离开那些电台了。无聊的话找我。
+	Come over to my place, Cal.	来我家吧，Cal。
+	I could use the company — wanna come over to my place?	我正想有人陪，要来我家吗？
+	Whoa, seriously? I'm already on my way over!	哇，真的？我已经在路上了！
+	I'm outside The Rusty Anchor in Key Lento — pick me up!	我在 Key Lento 的 The Rusty Anchor 外面，来接我！
+	Miss you already babe. Text me when you're free ;)	已经想你了，宝贝。有空给我发消息 ;)
+	Hey babe, been thinking about you all day. Text me whenever you want me all to yourself ;)	嘿宝贝，我一整天都在想你。想独占我的时候就给我发消息 ;)
+	Get over here, Jason ;)	快过来，Jason ;)
+	Stop talking and get over to my place right now ;)	别废话了，现在就来我家 ;)
+	Heading straight to your door right now babe ;)	这就直奔你家门口，宝贝 ;)
+	Come pick me up outside The Rusty Anchor — I'm waiting.	来 The Rusty Anchor 外面接我，我等着呢。
+	On my way.	这就来。
+	Maybe later.	也许晚点。
+	Not tonight.	今晚不行。
+	Saw your Fappages ad — I'm ready to book tonight.	看到你的 Fappages 广告了，今晚想预约。
+	Book again / head over?	再约一次 / 过来吗？
+	Hey! Saw we matched on Pester — let's link up!	嘿！我们在 Pester 上配对了，见个面吧！
+	Still down to hang out?	还想出来玩吗？
+	Hey, good meeting you! Want to hang out again?	嘿，很高兴认识你！要再出来玩吗？
+	Come on up to my apartment — door's unlocked. Bring cash ;)	上来我公寓吧，门没锁。带上现金 ;)
+	Invite him over again ;)	再邀请他一次 ;)
+	Text me anytime you want some company ;)	想有人陪就随时给我发消息 ;)
+	Hell yes. Come pick me up ;)	当然好。来接我吧 ;)
+	Hey Jason, thanks again for fixing my sink. Text me anytime you want some company ;)	嘿 Jason，再次谢谢你帮我修水槽。想有人陪就随时给我发消息 ;)
+	Want to come over to my place?	想来我家吗？
+	Hell yes. Come pick me up, or I'll head right over ;)	当然好。来接我，或者我直接过去 ;)
+	Mandy is typing...	Mandy 正在输入...
+	Still down to come over?	还想过来吗？
+	That was amazing... text me anytime for round two ;)	太棒了……想来第二回合随时找我 ;)
+	That was amazing, Jason... text me anytime you want round two ;)	太棒了，Jason……想来第二回合随时找我 ;)
+	Meet me at my Crosstown apartment — I'm heading back now ;)	到我 Crosstown 的公寓见，我正往回走 ;)
+	Accept {0} (+${rate} VIP) — Come to my apartment	接受 {0}（+${rate} VIP）— 来我的公寓
+	Send	发送
+	Private Pole Show	私人钢管秀
+	Private Couch Lap Dance	私人沙发膝上舞
+	Full VIP Incall	上门全套 VIP
+	ONLINE — Standard Rates ($250-$450)	在线 — 标准价格（$250-$450）
+	ONLINE — VIP High-Roller Rates ($400-$750)	在线 — VIP 豪客价格（$400-$750）
+	PAUSED — Listing Offline	已暂停 — 广告离线
+	Listing online: $250-$450	广告已上线：$250-$450
+	Listing online, VIP: $400-$750	广告已上线，VIP：$400-$750
+	Listing paused	广告已暂停
+	My Listing	我的广告
+	Crosstown Apartment	Crosstown 公寓
+	your Crosstown Apartment	你的 Crosstown 公寓
+	your apartment	你的公寓
+	Private Lap Dance	私人膝上舞
+	Manage My Escort Listing	管理我的伴游广告
+	Accept {0} (+${1})	接受 {0}（+${1}）
+	Text {0} to Book (${1})	给 {0} 发消息预约（${1}）
+	VIP Request: {0!}  |  Pays +${rate} Cash  |  Ready Now	VIP 请求：{0}  |  支付 +${rate} 现金  |  随时可来
+	MY LISTING  |  PAYING CLIENT REQUESTS  |  FAPPAGES	我的广告  |  付费客人请求  |  FAPPAGES
+	SPONSORED  |  TOP AD  |  FAPPAGES VICE CITY	赞助  |  置顶广告  |  FAPPAGES VICE CITY
+	Fappages > My Listing > Clients	Fappages > 我的广告 > 客人
+	Fappages > Vice City > Men	Fappages > Vice City > 男士
+	Fappages > Vice City > Escorts	Fappages > Vice City > 伴游
+	Never skip leg day. Looking for a strong Vice City guy who can spot my squats and keep up with my cardio after dark.	练腿日从不缺席。想找个强壮的 Vice City 男人，帮我护杠深蹲，晚上还跟得上我的有氧。
+	Hey handsome ;) Saw we matched on Pester! Just finished legs at Ajax Gym — wanna come scoop me or should I head to your place?	嗨帅哥 ;) 我们在 Pester 上配对了！刚在 Ajax Gym 练完腿，你来接我，还是我去你家？
+	Say less papi ;) Heading straight over to your crib right now!	不用多说，papi ;) 这就直奔你家！
+	Bet ;) I'm right outside Ajax Gym on Vice Beach — come pick me up!	成 ;) 我就在 Vice Beach 的 Ajax Gym 外面，来接我！
+	Glasses stay on, stress stays off. Swipe right if you know how to drive fast and treat a curvy baddie right.	眼镜不摘，压力不留。会飙车、懂得疼曲线美女的就右滑。
+	Heyyy ;) Imani from Pester! Wrapping up at Venus Fitness — you trying to link up tonight?	嗨呀 ;) 我是 Pester 的 Imani！在 Venus Fitness 快收工了，今晚见一面？
+	Ooh say no more. Pulling up to your place in a sec ;)	哦，不用多说。马上到你家 ;)
+	Come grab me outside Venus Fitness in Ocean Beach — I'm ready!	来 Ocean Beach 的 Venus Fitness 外面接我，我准备好了！
+	Tie-dye sets, iced matcha, and zero small talk. Let's skip the awkward coffee date and go straight to the fun part.	扎染套装、冰抹茶、零寒暄。跳过尴尬的咖啡约会，直接进入有趣的部分。
+	Hi cutie ;) Kira from Pester! Just got off the floor at Zenith Gym — free right now?	嗨可爱 ;) 我是 Pester 的 Kira！刚在 Zenith Gym 忙完，现在有空吗？
+	Yay! Heading right over to your place now ;)	好耶！现在就去你家 ;)
+	Pull up outside Zenith Gym Downtown — I'll hop right in!	把车停在 Zenith Gym Downtown 外面，我马上上车！
+	Sun, saltwater, and terrible decisions in Vice City. Swipe right if you've got AC at your place and strong hands.	阳光、海水，还有在 Vice City 做的糟糕决定。家里有空调、双手有力的就右滑。
+	Hey handsome ;) Chloe from Pester! Still down at Ocean Beach in my bikini — wanna hang out?	嗨帅哥 ;) 我是 Pester 的 Chloe！还穿着比基尼待在 Ocean Beach，要出来玩吗？
+	Mmm yes please! On my way over to your crib right now ;)	嗯，好呀！这就去你家 ;)
+	Come scoop me by Sixth & Harper on Ocean Beach — see you in a min!	来 Ocean Beach 的 Sixth & Harper 接我，一会儿见！
+	Gold body chains and sunset vibes. Thick in all the right places and definitely not looking for a pen pal.	金色身体链，日落氛围。该丰满的地方都丰满，绝不是来找笔友的。
+	What's good handsome ;) Brianna from Pester. Just left the pool party — wanna link up?	帅哥近来如何 ;) 我是 Pester 的 Brianna。刚离开泳池派对，见个面？
+	On my way to your place right now baby. Leave the door open ;)	这就去你家，宝贝。门别关 ;)
+	Meet me by Ocean Beach Sixth & Harper — I'm right out front!	在 Ocean Beach 的 Sixth & Harper 见，我就在前面！
+	Off the boat early and looking for trouble. Curves, ink, and zero filter — message me if you can handle it.	提早下船，想惹点麻烦。曲线、纹身、毫无过滤，招架得住就给我发消息。
+	Hola guapo ;) Camila from Pester! Ready to show me a good time tonight?	Hola guapo ;) 我是 Pester 的 Camila！今晚准备好让我开心了吗？
+	Si papi ;) Heading straight to your place right now!	Si papi ;) 这就直奔你家！
+	Come pick me up by Ocean Beach — waiting for you!	来 Ocean Beach 接我，等你哦！
+	Good energy, flexible body, and bad intentions. Always down for a post-workout hangout at your place.	能量满满，身体柔软，心思不纯。练完随时愿意去你家坐坐。
+	Hey! Bailey from Pester ;) Just got out of yoga at Venus Fitness — wanna hang out?	嘿！我是 Pester 的 Bailey ;) 刚在 Venus Fitness 上完瑜伽，出来玩吗？
+	Awesome, heading straight over to your crib now ;)	太好了，现在就去你家 ;)
+	Come grab me outside Venus Fitness — I'm stretching out front!	来 Venus Fitness 外面接我，我正在门口拉伸！
+	Tattoos, heavy lifts, and late-night drives through Vice City. Come see if you can out-lift me.	纹身、大重量，还有 Vice City 的深夜兜风。来看看你能不能举得比我重。
+	Yo ;) Andy from Pester! Just wrapped my session at Dynamix — down to chill?	哟 ;) 我是 Pester 的 Andy！刚在 Dynamix 练完，要一起放松下吗？
+	Cool, heading straight over to your crib now!	行，这就去你家！
+	I'm outside Dynamix Fitness in Crosstown — pull up!	我在 Crosstown 的 Dynamix Fitness 外面，开过来吧！
+	Leopard print, full curves, and Vice City nightlife energy. Looking for a real man who appreciates thickness.	豹纹、丰满曲线，还有 Vice City 夜生活的活力。找一个懂得欣赏丰腴之美的真男人。
+	Hey handsome ;) Priya from Pester! Ready for a wild night in Vice City?	嗨帅哥 ;) 我是 Pester 的 Priya！准备好在 Vice City 疯狂一夜了吗？
+	Mmm I'm on my way to your place right now babe ;)	嗯，我正往你家去，宝贝 ;)
+	Come pick me up outside Dynamix Fitness in Crosstown!	来 Crosstown 的 Dynamix Fitness 外面接我！
+	Quiet in the gym, definitely not quiet behind closed doors. Swipe right if you don't waste time.	在健身房很安静，关起门来可一点也不。不浪费时间的就右滑。
+	Hey ;) Mei from Pester! Just finished training at Zenith Gym — wanna meet up?	嗨 ;) 我是 Pester 的 Mei！刚在 Zenith Gym 练完，见个面？
+	Heading straight over to your crib now ;)	现在就直奔你家 ;)
+	Come grab me outside Zenith Gym Downtown!	来 Zenith Gym Downtown 外面接我！
+	Vice Beach born and raised. Matching sets, gold hoops, and enough stamina to wear you out twice.	土生土长的 Vice Beach 人。成套运动装、金色圈耳环，体力足够让你累趴两次。
+	Hola babe ;) Elena from Pester! Just got done at Ajax Gym — wanna link?	Hola 宝贝 ;) 我是 Pester 的 Elena！刚在 Ajax Gym 练完，见一面？
+	Say less! Heading right over to your place now ;)	懂了！这就去你家 ;)
+	Pull up outside Ajax Gym on Vice Beach — I'm out front!	把车停在 Vice Beach 的 Ajax Gym 外面，我就在门口！
+	Thick thighs save lives. Fresh out of Venus Fitness looking for a guy who knows how to unwind properly.	大腿有肉，拯救世界。刚从 Venus Fitness 出来，找个懂得好好放松的男人。
+	Hey cutie ;) Nia from Pester! Still in my gym set at Venus Fitness — wanna hang?	嗨可爱 ;) 我是 Pester 的 Nia！还穿着健身服在 Venus Fitness，出来玩？
+	Ooh bet ;) On my way to your place right now!	哦，成 ;) 这就去你家！
+	Come scoop me outside Venus Fitness in Ocean Beach!	来 Ocean Beach 的 Venus Fitness 外面接我！
+	Post-workout glow and zero drama. Message me if you've got cold drinks and a comfortable bed.	练后容光焕发，零是非。有冷饮和舒服的床就给我发消息。
+	Hey handsome ;) Sofia from Pester! Just finished my workout at Ajax Gym — free?	嗨帅哥 ;) 我是 Pester 的 Sofia！刚在 Ajax Gym 练完，有空吗？
+	Heading right over to your crib now babe ;)	现在就去你家，宝贝 ;)
+	Meet me outside Ajax Gym on Vice Beach — ready when you are!	在 Vice Beach 的 Ajax Gym 外面见，随时可以！
+	Spicy, curvy, and always dressed in neon pink. Let's get a second workout in back at your place.	火辣、有曲线，总穿荧光粉。去你家再练一场吧。
+	Hola ;) Gabriela from Pester! Ready for a private cardio session?	Hola ;) 我是 Pester 的 Gabriela！准备好来一场私人有氧了吗？
+	Yes!! Pulling up to your crib in a minute ;)	好！！一分钟后到你家 ;)
+	Come pick me up outside Venus Fitness in Ocean Beach!	到 Ocean Beach 的 Venus Fitness 外面来接我！
+	Pink hair, ocean breeze, and ridiculous flexibility. Looking for someone spontaneous tonight.	粉色头发、海风，还有惊人的柔韧度。今晚想找个随性的人。
+	Heyyy ;) Skylar from Pester! Just wrapped beach yoga — wanna hang out?	嗨呀 ;) 我是 Pester 的 Skylar！刚做完沙滩瑜伽，出来玩吗？
+	Ooh yes! Heading over to your place right now ;)	哦，好呀！这就过去你家 ;)
+	Come grab me by Ocean Beach Sixth & Harper!	来 Ocean Beach 的 Sixth & Harper 接我！
+	Curly crown, pearl choker, and serious curves. Swipe right if you can keep up with a real Vice City baddie.	一头卷发、珍珠颈链、傲人曲线。跟得上正宗 Vice City 辣妹的就右滑。
+	Hey handsome ;) Tasha from Pester! Done coaching at Dynamix — trying to link?	嗨帅哥 ;) 我是 Pester 的 Tasha！在 Dynamix 带完课了，要见面吗？
+	Say no more baby, on my way to your crib now ;)	不用多说，宝贝，这就去你家 ;)
+	Pull up outside Dynamix Fitness in Crosstown — I'm right out front!	把车停在 Crosstown 的 Dynamix Fitness 外面，我就在门口！
+	Red curls, gold hoops, and zero chill. Down to ride around Vice City or go straight back to yours.	红色卷发、金色圈耳环，一刻不闲。可以在 Vice City 兜风，也可以直接去你家。
+	Yo handsome ;) Zoe from Pester. Chilling outside Ajax Gym — what's the move?	哟帅哥 ;) 我是 Pester 的 Zoe。正在 Ajax Gym 外面闲着，有什么安排？
+	Bet ;) Heading right over to your place now!	成 ;) 现在就去你家！
+	Scoop me outside Ajax Gym on Vice Beach — let's ride!	来 Vice Beach 的 Ajax Gym 外面接我，出发！
+	Heavy squats, thick hips, and sweet smile. Looking for a real one who loves curves and late nights.	大重量深蹲、丰满臀胯、甜美笑容。找个爱曲线、爱熬夜的真心人。
+	Hey baby ;) Monique from Pester! Just got done lifting at Dynamix — wanna chill?	嗨宝贝 ;) 我是 Pester 的 Monique！刚在 Dynamix 举完铁，一起放松下？
+	Mmm on my way over to your crib right now ;)	嗯，这就去你家 ;)
+	Great with my hands and even better company after hours. Swipe right if you need some tension relieved.	双手很巧，下班后更会陪人。需要缓解紧绷的就右滑。
+	Hey handsome ;) Aanya from Pester! Just wrapped up at Zenith Gym — wanna meet up?	嗨帅哥 ;) 我是 Pester 的 Aanya！刚在 Zenith Gym 忙完，见个面？
+	Heading straight over to your place now ;)	现在直接去你家 ;)
+	Come scoop me outside Zenith Gym Downtown — see you soon!	来 Zenith Gym Downtown 外面接我，待会儿见！
+	Running guest lists at the Rico Huxley all day, looking for a Vice City guy worth sneaking off shift for.	整天在 Rico Huxley 管宾客名单，想找个值得我翘班的 Vice City 男人。
+	Hey ;) Nicky from Pester! Just got off VIP duty at the Rico Huxley — wanna get out of here?	嗨 ;) 我是 Pester 的 Nicky！刚在 Rico Huxley 结束 VIP 值班，想不想离开这儿？
+	Say less ;) Slipping out the back and heading straight to your place now!	懂了 ;) 我从后门溜出去，直奔你家！
+	Pull up outside the Rico Huxley Hotel — I'll hop right in!	把车停在 Rico Huxley Hotel 外面，我马上上车！
+	Thigh-high boots, champagne splits, and zero interest in boring small talk. Swipe right if you can keep up.	过膝长靴、共饮香槟，对无聊寒暄毫无兴趣。跟得上就右滑。
+	Hey handsome ;) Tessa from Pester! Wrapping up a penthouse party at the Rico Huxley — you up?	嗨帅哥 ;) 我是 Pester 的 Tessa！Rico Huxley 顶层派对快散了，还没睡吧？
+	Mmm yes ;) Heading straight over to your crib right now!	嗯，好 ;) 现在就直奔你家！
+	Meet me out front of the Rico Huxley Hotel — I'm already in my heels!	在 Rico Huxley Hotel 门口见，我高跟鞋都穿好了！
+	Sun visor on, inhibitions off. Looking for a strong Vice City local to take me out of this cabana tonight.	遮阳帽戴上，拘束放下。找个强壮的 Vice City 本地人，今晚带我离开这间凉亭。
+	Hola guapo ;) Marisol from Pester! Still lounging by the Rico Huxley pool — wanna scoop me?	Hola guapo ;) 我是 Pester 的 Marisol！还躺在 Rico Huxley 的泳池边，来接我吗？
+	Si papi ;) Grabbing my bag and heading to your place right now!	Si papi ;) 拿上包，这就去你家！
+	Come grab me outside the Rico Huxley Hotel — I'm right by the valet!	来 Rico Huxley Hotel 外面接我，我就在代客泊车旁边！
+	Yellow bikini, cute frames, and stiff Vice City rum punches. Message me if you want the VIP treatment.	黄色比基尼、可爱眼镜，还有够劲的朗姆潘趣酒。想要 VIP 待遇就给我发消息。
+	Heyyy ;) Lola from Pester! Just clocked out from the Rico Huxley pool bar — free tonight?	嗨呀 ;) 我是 Pester 的 Lola！刚从 Rico Huxley 泳池吧下班，今晚有空吗？
+	Bet ;) Heading right over to your place now — don't lock the door!	成 ;) 现在就去你家，门别锁！
+	Pull up outside the Rico Huxley Hotel — I'm waiting out front!	把车停在 Rico Huxley Hotel 外面，我在门口等！
+	Blonde waves, sheer dresses, and late-night Vice City drives. Skip the dinner reservation and come get me.	金色波浪发、薄纱裙、Vice City 深夜兜风。别订晚餐了，直接来接我。
+	Hey trouble ;) Sienna from Pester! Done hosting the rooftop at Rico Huxley — wanna hang?	嗨，坏家伙 ;) 我是 Pester 的 Sienna！Rico Huxley 天台忙完了，出来玩？
+	Ooh say no more ;) Coming straight to your place right now!	哦，不用多说 ;) 这就直奔你家！
+	Scoop me outside the Rico Huxley Hotel — see you in a minute!	来 Rico Huxley Hotel 外面接我，一会儿见！
+	Spinning house sets by the infinity pool all afternoon. Looking for a handsome distraction after my set.	整个下午在无边泳池旁放 house。想找个帅气的消遣，等我打完碟。
+	Hey handsome ;) Amara from Pester! Just wrapped my pool set at Rico Huxley — you free?	嗨帅哥 ;) 我是 Pester 的 Amara！刚在 Rico Huxley 泳池打完碟，你有空吗？
+	Say less babe ;) Heading over to your crib right now!	懂了宝贝 ;) 现在就去你家！
+	Come pick me up outside the Rico Huxley Hotel — I'm ready!	来 Rico Huxley Hotel 外面接我，我准备好了！
+	Neon swimwear, saltwater hair, and zero filter. Swipe right if you know how to show a blonde a wild night.	荧光泳装、海水发丝、毫无过滤。会让金发妞疯狂一夜的就右滑。
+	Heyy ;) Hailey from Pester! Just stepped off the yacht by the Rico Huxley — wanna link up?	嗨 ;) 我是 Pester 的 Hailey！刚在 Rico Huxley 旁下游艇，见个面？
+	Hell yeah ;) Heading straight to your place right now!	当然啦 ;) 这就直奔你家！
+	Pull up by the Rico Huxley Hotel — I'll be right out front!	开到 Rico Huxley Hotel 旁，我就在正门口！
+	Gold jewelry, sun-kissed melanin, and white bikinis. Looking for a confident guy who doesn't waste time.	金饰、阳光吻过的深色肌肤、白色比基尼。找个自信又不浪费时间的男人。
+	What's good handsome ;) Naomi from Pester. Just left the cabanas at Rico Huxley — wanna hang?	帅哥近来如何 ;) 我是 Pester 的 Naomi。刚离开 Rico Huxley 的凉亭，出来玩？
+	On my way to your crib right now baby ;) Keep the AC on!	这就去你家，宝贝 ;) 空调别关！
+	Meet me right outside the Rico Huxley Hotel — don't be late!	在 Rico Huxley Hotel 外面见，别迟到！
+	Styled a pool shoot all morning and now I'm bored. Come rescue me from these tourists and take me home.	一上午都在给泳池拍摄做造型，现在好无聊。来把我从这些游客手里救走，带我回家。
+	Hi cutie ;) Yuki from Pester! Wrapped my shoot at the Rico Huxley pool — free right now?	嗨可爱 ;) 我是 Pester 的 Yuki！Rico Huxley 泳池的拍摄结束了，现在有空吗？
+	Yay! Heading straight over to your place now ;)	好耶！现在直奔你家 ;)
+	Come scoop me outside the Rico Huxley Hotel — I'm waiting!	来 Rico Huxley Hotel 外面接我，等你！
+	Tan lines, white lace swimwear, and Vice City heat. Swipe right if you've got strong hands and a fast car.	晒痕、白色蕾丝泳装、Vice City 的热浪。双手有力又有快车的就右滑。
+	Hola handsome ;) Carmen from Pester! Just got off the pool deck at Rico Huxley — wanna meet?	Hola 帅哥 ;) 我是 Pester 的 Carmen！刚离开 Rico Huxley 的泳池边，想见面吗？
+	Si ;) Heading right over to your place now papi!	Si ;) 现在就去你家，papi！
+	Pull up outside the Rico Huxley Hotel — I'll spot your ride!	把车停在 Rico Huxley Hotel 外面，我会认出你的车！
+	Sun hat on the boat, troublemaker off the boat. Let's ditch the marina crowd and head back to yours.	船上戴着遮阳帽，下船就爱惹事。甩开码头的人群，去你家吧。
+	Hey handsome ;) Isabella from Pester! Just docked by the Rico Huxley — want some company?	嗨帅哥 ;) 我是 Pester 的 Isabella！刚在 Rico Huxley 旁靠岸，想有人陪吗？
+	Smart in glasses, naughty out of them. Swipe right if you want a girl who knows every suite in Vice City.	戴眼镜时聪明，摘下后淘气。想要一个熟悉 Vice City 每间套房的女孩就右滑。
+	Hey ;) Hannah from Pester! Done with my shift at the Rico Huxley — wanna sneak away?	嗨 ;) 我是 Pester 的 Hannah！Rico Huxley 的班结束了，溜出去玩？
+	Awesome, heading straight to your place right now ;)	太好了，这就直奔你家 ;)
+	Meet me right outside the Rico Huxley Hotel — see you soon!	在 Rico Huxley Hotel 外面见，待会儿见！
+	Hot-pink bikini, zero filter, and definitely not looking for a pen pal. Tell me when to come over.	亮粉色比基尼、毫无过滤，绝不是来找笔友的。告诉我什么时候过去。
+	Heyyy ;) Hana from Pester! Still chilling by the Rico Huxley roof pool — wanna link up?	嗨呀 ;) 我是 Pester 的 Hana！还在 Rico Huxley 屋顶泳池边待着，见一面？
+	On my way to your place right now cutie ;)	这就去你家，可爱 ;)
+	Come grab me out front of the Rico Huxley Hotel!	来 Rico Huxley Hotel 门口接我！
+	Throwing private VIP parties all week — now I want a private afterparty for two. Message me first.	整周都在办私人 VIP 派对，现在想要一个只属于两人的续摊。你先发消息吧。
+	Hey handsome ;) Mina from Pester! Just wrapped an event at the Rico Huxley — you free?	嗨帅哥 ;) 我是 Pester 的 Mina！Rico Huxley 的活动刚结束，你有空吗？
+	Perfect ;) Heading straight over to your crib now!	完美 ;) 现在就直奔你家！
+	Loud bass, stacked curves, and VIP tables in Crosstown. Swipe right if you can handle real Vice City energy.	重低音、火辣曲线、Crosstown 的 VIP 桌。承受得住真正 Vice City 能量的就右滑。
+	Yo handsome ;) Roxy from Pester! Chilling at Jack of Hearts VIP — wanna slide out with me?	哟帅哥 ;) 我是 Pester 的 Roxy！正在 Jack of Hearts 的 VIP 区，要跟我溜出去吗？
+	Say less ;) Heading straight to your crib right now baby!	懂了 ;) 这就直奔你家，宝贝！
+	Pull up outside Jack of Hearts in Crosstown — I'm stepping out!	把车停在 Crosstown 的 Jack of Hearts 外面，我正出来！
+	Metallic dress, thigh-high boots, and all eyes on me. Looking for a real one to spoil me after the club.	金属光泽裙、过膝长靴，全场目光都在我身上。找个真心人，散场后宠宠我。
+	Heyyy ;) Bae-Luxe from Pester! Wrapping up my night at NINE1NINE — you tryna link?	嗨呀 ;) 我是 Pester 的 Bae-Luxe！NINE1NINE 这边快结束了，见个面？
+	Ooh bet ;) Pulling up to your place right now!	哦，成 ;) 马上到你家！
+	Come scoop me outside NINE1NINE — I'm right by the velvet rope!	来 NINE1NINE 外面接我，我就在天鹅绒围栏旁！
+	Long braids, fitted denim, and zero drama. Let's ditch the loud bass at The Vault and go somewhere quieter.	长辫子、修身牛仔、零是非。离开 The Vault 吵闹的低音，去个安静点的地方吧。
+	Hey handsome ;) Cerise from Pester! Just got a break at The Vault — wanna hang tonight?	嗨帅哥 ;) 我是 Pester 的 Cerise！在 The Vault 刚好休息，今晚出来玩吗？
+	Say no more ;) Heading straight over to your crib now!	不用多说 ;) 这就直奔你家！
+	Pull up outside The Vault — I'll meet you at the curb!	把车停在 The Vault 外面，我在路边等你！
+	All-white fit, thigh-high boots, and Vice Beach nightlife. Swipe right if you know how to treat a queen.	一身纯白、过膝长靴、Vice Beach 的夜生活。懂得如何对待女王的就右滑。
+	Hola guapo ;) Giselle from Pester! Done with VIP tables at Doigt d'Or — wanna come get me?	Hola guapo ;) 我是 Pester 的 Giselle！Doigt d'Or 的 VIP 桌忙完了，来接我吗？
+	Come pick me up outside Doigt d'Or on Vice Beach — waiting on you!	来 Vice Beach 的 Doigt d'Or 外面接我，等你哦！
+	Red leather dress, cute glasses, and bad intentions after midnight. Message me if you're still awake.	红色皮裙、可爱眼镜，午夜后心思不纯。还没睡就给我发消息。
+	Hey cutie ;) Sora from Pester! Just wrapped at Shore Club — want to head back to yours?	嗨可爱 ;) 我是 Pester 的 Sora！刚在 Shore Club 收工，一起回你家？
+	Mmm yes ;) Heading straight over to your place right now!	嗯，好 ;) 这就直接去你家！
+	Scoop me right outside Shore Club — I'll hop right in!	来 Shore Club 门口接我，我马上上车！
+	Emerald lace, Latin curves, and midnight shifts at Delights. Always down for a private afterparty.	祖母绿蕾丝、拉丁曲线、Delights 的午夜班。随时乐意来场私人续摊。
+	Hey papi ;) Bianca from Pester! Just finished my set at Delights — wanna hang out?	嗨 papi ;) 我是 Pester 的 Bianca！刚在 Delights 演完，出来玩吗？
+	Ooh yes ;) Heading straight over to your crib right now!	哦，好 ;) 现在就直奔你家！
+	Come grab me outside Delights Cabaret — I'm ready to bounce!	来 Delights Cabaret 外面接我，随时可以走！
+	Strawberry-blonde waves, neon cyan sets, and zero shyness. Swipe right if you want an unforgettable night.	草莓金波浪发、荧光青套装，一点也不害羞。想要难忘一夜就右滑。
+	Hey handsome ;) Amber from Pester! Off stage early at Delights — free right now?	嗨帅哥 ;) 我是 Pester 的 Amber！今晚在 Delights 提早下台，现在有空吗？
+	Hell yeah ;) On my way to your place right now!	当然啦 ;) 这就去你家！
+	Pull up outside Delights Cabaret — I'll be right out front!	把车停在 Delights Cabaret 外面，我就在门口！
+	White thigh-highs, velvet booths, and late nights in Crosstown. Message me if you're ready to play.	白色过膝袜、天鹅绒卡座、Crosstown 的深夜。想玩就给我发消息。
+	Heyyy ;) Simone from Pester! Wrapping up at Jack of Hearts — wanna take me home?	嗨呀 ;) 我是 Pester 的 Simone！Jack of Hearts 快收工了，想带我回家吗？
+	Say less baby ;) Heading straight over to your crib now!	懂了宝贝 ;) 现在就直奔你家！
+	Come scoop me outside Jack of Hearts in Crosstown!	来 Crosstown 的 Jack of Hearts 外面接我！
+	Jet-black hair, fishnets, and dark neon nights. Looking for a dangerous Vice City guy to keep me up.	乌黑头发、渔网袜、暗夜霓虹。找个危险的 Vice City 男人，让我睡不着。
+	Hey trouble ;) Raven from Pester! Just got off at The Vault — still awake?	嗨，坏家伙 ;) 我是 Pester 的 Raven！刚从 The Vault 下班，还醒着吗？
+	Mmm bet ;) Heading straight to your place right now!	嗯，成 ;) 这就直奔你家！
+	Meet me outside The Vault — I'm stepping out the side door!	在 The Vault 外面见，我正从侧门出来！
+	Satin mini dress, thigh ink, and VIP wristbands. Let's leave the dance floor and make our own fun.	缎面迷你裙、大腿纹身、VIP 手环。离开舞池，我们自己找乐子吧。
+	Hey handsome ;) Jade from Pester! At NINE1NINE right now — wanna come steal me away?	嗨帅哥 ;) 我是 Pester 的 Jade！我正在 NINE1NINE，要来把我带走吗？
+	Yes please ;) Heading straight over to your crib now!	好呀，拜托了 ;) 现在就直奔你家！
+	Pull up outside NINE1NINE — I'm right out front!	把车停在 NINE1NINE 外面，我就在门口！
+	Glossy black leather dress and thick curves. Swipe right if you know how to keep a Vice City baddie happy.	亮黑皮裙、丰满曲线。懂得让 Vice City 辣妹开心的就右滑。
+	What's up handsome ;) Kendra from Pester! Wrapping up at Shore Club — wanna link?	帅哥最近怎样 ;) 我是 Pester 的 Kendra！Shore Club 快收工了，见一面？
+	On my way to your place right now baby ;)	这就去你家，宝贝 ;)
+	Come pick me up outside Shore Club — I'm ready!	来 Shore Club 外面接我，我准备好了！
+	Fiery orange waves, loud music, and zero filter. Come scoop me from Crosstown and let's get wild.	火焰橙波浪发、震耳音乐、毫无过滤。来 Crosstown 接我，一起疯吧。
+	Heyyy ;) Nyla from Pester! Just left the dance floor at Jack of Hearts — you free?	嗨呀 ;) 我是 Pester 的 Nyla！刚离开 Jack of Hearts 的舞池，你有空吗？
+	Bet ;) Heading straight to your crib right now!	成 ;) 这就直奔你家！
+	Scoop me outside Jack of Hearts in Crosstown!	到 Crosstown 的 Jack of Hearts 外面来接我！
+	Thigh-high boots, inked curves, and Vice City heat. Swipe right if you want the after-hours experience.	过膝长靴、纹身曲线、Vice City 的热浪。想体验下班后的精彩就右滑。
+	Hola papi ;) Paloma from Pester! Just got off shift at Jack of Hearts — wanna chill?	Hola papi ;) 我是 Pester 的 Paloma！刚从 Jack of Hearts 下班，一起放松下？
+	Si ;) Heading right over to your place now baby!	Si ;) 现在就去你家，宝贝！
+	Pull up outside Jack of Hearts in Crosstown — waiting on you!	把车停在 Crosstown 的 Jack of Hearts 外面，等你哦！
+	Crimson thigh-high boots, fishnets, and zero chill. Message me if you can keep up past 3 AM.	深红过膝长靴、渔网袜，一刻不闲。能撑过 3 AM 就给我发消息。
+	Hey handsome ;) Celeste from Pester! Done dancing at Doigt d'Or — wanna take me home?	嗨帅哥 ;) 我是 Pester 的 Celeste！在 Doigt d'Or 跳完舞了，想带我回家吗？
+	Come grab me outside Doigt d'Or on Vice Beach!	来 Vice Beach 的 Doigt d'Or 外面接我！
+	Gold choker, thick curves, and Vice Beach bottle service. Ready to ditch this club for a real man.	金色颈链、丰满曲线、Vice Beach 的酒水服务。准备甩掉这家俱乐部，去找个真男人。
+	Hey fine thing ;) Chanel from Pester! Off shift at Doigt d'Or — wanna hang tonight?	嗨大帅哥 ;) 我是 Pester 的 Chanel！Doigt d'Or 下班了，今晚出来玩？
+	Say less ;) Coming straight over to your place right now!	懂了 ;) 这就直接去你家！
+	Meet me right outside Doigt d'Or on Vice Beach!	在 Vice Beach 的 Doigt d'Or 外面见！
+	Classy on the guest list, naughty behind closed doors. Swipe right if you want to skip the line.	宾客名单前优雅得体，关起门来淘气十足。想免排队就右滑。
+	Hey ;) Audrey from Pester! Just closed out the guest list at Doigt d'Or — free tonight?	嗨 ;) 我是 Pester 的 Audrey！Doigt d'Or 的宾客名单刚收工，今晚有空吗？
+	Awesome ;) Heading straight over to your crib now!	太好了 ;) 现在就直奔你家！
+	Pull up outside Doigt d'Or on Vice Beach — see you in a sec!	把车停在 Vice Beach 的 Doigt d'Or 外面，马上见！
+	Morning waves, sunset drinks, and late-night company. Swipe right if you don't mind saltwater and strong hands.	清晨冲浪、日落小酌、深夜相伴。不介意海水和有力双手的就右滑。
+	Hola guapa ;) Mateo from Pester! Just got off the water at Ocean Beach — wanna link up?	Hola guapa ;) 我是 Pester 的 Mateo！刚从 Ocean Beach 上岸，见个面？
+	Grabbing a towel and heading straight to your place ;)	拿条毛巾就直奔你家 ;)
+	Come scoop me on Ocean Beach Promenade — I'm right by the boardwalk!	来 Ocean Beach Promenade 接我，我就在木栈道旁！
+	6'2" Vice Beach trainer. I'll push you past your limits in the gym and keep you up all night after.	身高 6'2" 的 Vice Beach 教练。在健身房让你突破极限，之后让你整夜不眠。
+	Hey gorgeous ;) Devon from Pester. Just wrapped up my last session at Ajax Gym — free tonight?	嗨美女 ;) 我是 Pester 的 Devon。刚在 Ajax Gym 带完最后一节课，今晚有空吗？
+	On my way to your place right now babe ;)	这就去你家，宝贝 ;)
+	Pull up outside Ajax Gym on Vice Beach — I'll hop right in.	把车停在 Vice Beach 的 Ajax Gym 外面，我马上上车。
+	Sun-tanned, laid-back, and off shift at sundown. Looking for a fiery Vice City local to show me around.	晒得黝黑、随性，日落就下班。找个热情的 Vice City 本地姑娘带我转转。
+	Hey ;) Luke from Pester! Just finished up near Venus Fitness — want some company?	嗨 ;) 我是 Pester 的 Luke！刚在 Venus Fitness 附近忙完，想有人陪吗？
+	Heading over to your crib now ;)	现在过去你家 ;)
+	I'm out front of Venus Fitness on South Beach — come grab me!	我在 South Beach 的 Venus Fitness 门口，来接我！
+	Crosstown boxer with heavy hands and a soft spot for Latina trouble. Let's skip the small talk.	Crosstown 的拳击手，拳头重，偏爱惹火的拉丁姑娘。寒暄就省了吧。
+	Que pasa mami ;) Rafa from Pester. Just wrapped sparring at Dynamix — wanna link?	Que pasa mami ;) 我是 Pester 的 Rafa。刚在 Dynamix 打完对练，见个面？
+	Headed straight to your door right now ;)	这就直奔你家门口 ;)
+	Pull up outside Dynamix Fitness in Crosstown — waiting on you.	把车停在 Crosstown 的 Dynamix Fitness 外面，等你。
+	Late studio nights, fast cars, and zero drama. Swipe right if you want a real man who knows how to please you.	深夜录音室、快车、零是非。想要一个懂得取悦你的真男人就右滑。
+	Hey fine thing ;) Darius from Pester. Just left the studio Downtown — wanna chill?	嗨大美女 ;) 我是 Pester 的 Darius。刚离开 Downtown 的录音室，一起放松下？
+	Sliding over to your place right now ;)	马上溜达到你家 ;)
+	Catch me right outside Zenith Gym Downtown.	到 Zenith Gym Downtown 外面找我。
+	Spent all day on the bay, now looking for somebody to spend the night with. Good vibes only.	在海湾待了一整天，现在想找个人共度夜晚。只要好氛围。
+	Hey ;) Kenji from Pester! Just docked by Ocean Beach — want to hang out?	嗨 ;) 我是 Pester 的 Kenji！刚在 Ocean Beach 靠岸，出来玩吗？
+	Walking over to your crib now ;)	正走去你家 ;)
+	I'm right on Ocean Beach Promenade — pull up!	我就在 Ocean Beach Promenade，开过来吧！
+	Sun, adrenaline, and zero strings attached. Tell me where to meet and I'm there.	阳光、肾上腺素、毫无牵绊。告诉我在哪见，我就到。
+	Hey gorgeous ;) Cole from Pester. Off the water early — wanna meet up?	嗨美女 ;) 我是 Pester 的 Cole。今天早早上岸了，见个面？
+	On my way to your place right now ;)	这就去你家 ;)
+	Come scoop me outside Venus Fitness South Beach.	来 Venus Fitness South Beach 外面接我。
+	VIP tables all night, private afterparties till sunrise. Let's make bad decisions together.	整夜 VIP 桌，私人续摊到日出。一起做些糟糕的决定吧。
+	Hola linda ;) Santi from Pester. Ready to ditch the crowd and head to yours?	Hola linda ;) 我是 Pester 的 Santi。准备好甩开人群去你家了吗？
+	Heading right over to your place now ;)	现在就去你家 ;)
+	Meet me right outside Ajax Gym on Vice Beach.	在 Vice Beach 的 Ajax Gym 外面见。
+	I pour stiff drinks and I don't miss. Swipe right if you want to get spoiled tonight.	我调的酒够劲，从不失手。今晚想被宠就右滑。
+	What's up beautiful ;) Marcus from Pester. Just got off shift — wanna link up?	美女最近怎样 ;) 我是 Pester 的 Marcus。刚下班，见个面？
+	On my way to your door now ;)	正往你家门口去 ;)
+	Pull up outside Dynamix Fitness Crosstown.	把车停在 Dynamix Fitness Crosstown 外面。
+	In Vice City for the week and looking for a gorgeous woman to keep me busy.	来 Vice City 待一周，想找个迷人的女人让我忙起来。
+	Hey ;) Nico from Pester! Walking Ocean Beach right now — want to meet up?	嗨 ;) 我是 Pester 的 Nico！正在 Ocean Beach 散步，想见面吗？
+	Heading straight to your place now ;)	现在直接去你家 ;)
+	Come scoop me on Ocean Beach Promenade.	来 Ocean Beach Promenade 接我。
+	Work hard, lift heavy, play harder. Let's grab a drink or head straight back to your place.	努力工作，拼命举铁，玩得更狠。喝一杯，或者直接去你家。
+	Hey stunning ;) Tariq from Pester. Just wrapped up at Zenith Gym — free now?	嗨，惊艳的你 ;) 我是 Pester 的 Tariq。刚在 Zenith Gym 练完，现在有空吗？
+	Headed straight over to your place now ;)	直接往你家去 ;)
+	Pull up outside Zenith Gym Downtown — I'll step right out.	把车停在 Zenith Gym Downtown 外面，我马上出来。
+	Endless stamina and always down for spontaneous nights. Message me first ;)	体力无穷，随时乐意来场即兴之夜。你先发消息 ;)
+	Hey ;) Dylan from Pester! Just got off the beach — want to spend tonight together?	嗨 ;) 我是 Pester 的 Dylan！刚离开沙滩，今晚想一起过吗？
+	On my way to your crib right now ;)	正在去你家的路上 ;)
+	Come pick me up outside Ajax Gym on Vice Beach!	来 Vice Beach 的 Ajax Gym 外面接我！
+	Fitness Coach  |  Ajax Gym (Vice Beach)	健身教练  |  Ajax Gym (Vice Beach)
+	Pilates & Glute Coach  |  Venus Fitness	普拉提与臀部教练  |  Venus Fitness
+	Personal Trainer  |  Zenith Gym	私人教练  |  Zenith Gym
+	Swimwear Model  |  Ocean Beach	泳装模特  |  Ocean Beach
+	Poolside Promoter  |  Vice Beach	泳池派对推广  |  Vice Beach
+	Yacht Hostess  |  Vice Marina	游艇女招待  |  Vice Marina
+	Yoga & Wellness  |  Venus Fitness	瑜伽与养生  |  Venus Fitness
+	Cross-Training  |  Dynamix Fitness	交叉训练  |  Dynamix Fitness
+	Dance Cardio  |  Dynamix Fitness	舞蹈有氧  |  Dynamix Fitness
+	Strength Coach  |  Zenith Gym	力量教练  |  Zenith Gym
+	HIIT Trainer  |  Ajax Gym (Vice Beach)	HIIT 教练  |  Ajax Gym (Vice Beach)
+	Athletic Model  |  Venus Fitness	运动模特  |  Venus Fitness
+	Leg-Day Regular  |  Ajax Gym (Vice Beach)	练腿日常客  |  Ajax Gym (Vice Beach)
+	Zumba & Sculpt  |  Venus Fitness	尊巴与塑形  |  Venus Fitness
+	Beach Yoga  |  Ocean Beach	沙滩瑜伽  |  Ocean Beach
+	Bootcamp Coach  |  Dynamix Fitness	训练营教练  |  Dynamix Fitness
+	Streetwear & Fitness  |  Ajax Gym	街头潮流与健身  |  Ajax Gym
+	Powerlifting  |  Dynamix Fitness	力量举  |  Dynamix Fitness
+	Physio & Pilates  |  Zenith Gym	理疗与普拉提  |  Zenith Gym
+	VIP Coordinator  |  Rico Huxley Hotel	VIP 协调员  |  Rico Huxley Hotel
+	VIP Hostess  |  Rico Huxley Penthouse	VIP 女招待  |  Rico Huxley Penthouse
+	Poolside Model  |  Rico Huxley	泳池模特  |  Rico Huxley
+	Cabana Bartender  |  Rico Huxley	凉亭调酒师  |  Rico Huxley
+	Rooftop Promoter  |  Rico Huxley	天台派对推广  |  Rico Huxley
+	Dayclub DJ  |  Rico Huxley Pool	日间俱乐部 DJ  |  Rico Huxley Pool
+	Yacht Crew  |  Rico Huxley Marina	游艇船员  |  Rico Huxley Marina
+	VIP Bottle Host  |  Rico Huxley	VIP 酒水招待  |  Rico Huxley
+	Swimwear Stylist  |  Rico Huxley	泳装造型师  |  Rico Huxley
+	Poolside Hostess  |  Rico Huxley	泳池女招待  |  Rico Huxley
+	Charter Hostess  |  Rico Huxley	包船女招待  |  Rico Huxley
+	Luxury Concierge  |  Rico Huxley	豪华礼宾  |  Rico Huxley
+	Influencer  |  Rico Huxley Rooftop	网红  |  Rico Huxley Rooftop
+	Event Producer  |  Rico Huxley	活动制作人  |  Rico Huxley
+	Real Dimez  |  Jack of Hearts VIP	Real Dimez  |  Jack of Hearts VIP
+	Real Dimez  |  NINE1NINE VIP	Real Dimez  |  NINE1NINE VIP
+	VIP Host  |  The Vault	VIP 接待  |  The Vault
+	Bottle Service  |  Doigt d'Or (VYB)	酒水服务  |  Doigt d'Or (VYB)
+	VIP Concierge  |  Shore Club	VIP 礼宾  |  Shore Club
+	VIP Dancer  |  Delights Cabaret	VIP 舞者  |  Delights Cabaret
+	VIP Entertainer  |  Delights Cabaret	VIP 艺人  |  Delights Cabaret
+	VIP Hostess  |  Jack of Hearts	VIP 女招待  |  Jack of Hearts
+	Late-Night Host  |  The Vault	深夜接待  |  The Vault
+	Nightlife Stylist  |  NINE1NINE	夜店造型师  |  NINE1NINE
+	Club Promoter  |  Shore Club	俱乐部推广  |  Shore Club
+	VIP Party Girl  |  Jack of Hearts	VIP 派对女郎  |  Jack of Hearts
+	VIP Dancer  |  Jack of Hearts	VIP 舞者  |  Jack of Hearts
+	Go-Go Dancer  |  Doigt d'Or (VYB)	Go-Go 舞者  |  Doigt d'Or (VYB)
+	VIP Bottle Girl  |  Doigt d'Or (VYB)	VIP 酒水女郎  |  Doigt d'Or (VYB)
+	Lounge Hostess  |  Doigt d'Or (VYB)	酒廊女招待  |  Doigt d'Or (VYB)
+	Surf Instructor  |  Ocean Beach	冲浪教练  |  Ocean Beach
+	Personal Trainer  |  Ajax Gym	私人教练  |  Ajax Gym
+	Lifeguard  |  South Beach	救生员  |  South Beach
+	Boxing Coach  |  Dynamix Fitness	拳击教练  |  Dynamix Fitness
+	Music Producer  |  Downtown	音乐制作人  |  Downtown
+	Yacht Captain  |  Vice Beach	游艇船长  |  Vice Beach
+	Jet Ski Guide  |  South Beach	水上摩托向导  |  South Beach
+	Club Promoter  |  Vice Beach	俱乐部推广  |  Vice Beach
+	Bartender  |  Crosstown	调酒师  |  Crosstown
+	Model & Photographer  |  Ocean Beach	模特与摄影师  |  Ocean Beach
+	Architect  |  Downtown	建筑师  |  Downtown
+	Pro Wakeboarder  |  Vice Beach	职业尾波滑手  |  Vice Beach
+	Meet up with {n}!	和 {n} 见面！
+	You and {n} matched on Pester! Press X / A / Enter to message her on WhatUp!	你和 {n} 在 Pester 上配对了！按 X / A / Enter 在 WhatUp! 上给她发消息！
+	You and {n} matched on Pester! Press X / A / Enter to message him on WhatUp!	你和 {n} 在 Pester 上配对了！按 X / A / Enter 在 WhatUp! 上给他发消息！
+	{n} tipped ${usd} (cash ${cash})	{n} 给的小费：${usd}（现金 ${cash}）
+	{n} paid you ${usd} (cash ${cash})	{n} 付款：${usd}（现金 ${cash}）
+	{n} followers dismissed	已遣散 {n} 名跟随者
+	Shift over: ${total} (${tips} tips, {dances} dance, {vip} VIP)	下班：${total}（小费 ${tips}，跳舞：{dances}，VIP：{vip}）
+	Shift over: ${total} (${tips} tips, {dances} dances, {vip} VIP)	下班：${total}（小费 ${tips}，跳舞：{dances}，VIP：{vip}）
+	Met near {area} on {d} {month!month} {y}	在 {area} 附近认识（{y}年{month}{d}日）
+	{n} contacts were removed.	已删除 {n} 位联系人。
+	{n} contacts were removed. The list could not be saved.	已删除 {n} 位联系人。 无法保存列表。
+	{n} contacts were removed. 1 contact kept: the photo could not be deleted.	已删除 {n} 位联系人。 保留 1 位：无法删除照片。
+	{n} contacts were removed. 1 contact kept: the photo could not be deleted. The list could not be saved.	已删除 {n} 位联系人。 保留 1 位：无法删除照片。 无法保存列表。
+	{n} contacts were removed. {k} contacts kept: the photo could not be deleted.	已删除 {n} 位联系人。 保留 {k} 位：无法删除照片。
+	{n} contacts were removed. {k} contacts kept: the photo could not be deleted. The list could not be saved.	已删除 {n} 位联系人。 保留 {k} 位：无法删除照片。 无法保存列表。
+	1 contact was removed.	已删除 1 位联系人。
+	1 contact was removed. The list could not be saved.	已删除 1 位联系人。 无法保存列表。
+	1 contact was removed. 1 contact kept: the photo could not be deleted.	已删除 1 位联系人。 保留 1 位：无法删除照片。
+	1 contact was removed. 1 contact kept: the photo could not be deleted. The list could not be saved.	已删除 1 位联系人。 保留 1 位：无法删除照片。 无法保存列表。
+	1 contact was removed. {k} contacts kept: the photo could not be deleted.	已删除 1 位联系人。 保留 {k} 位：无法删除照片。
+	1 contact was removed. {k} contacts kept: the photo could not be deleted. The list could not be saved.	已删除 1 位联系人。 保留 {k} 位：无法删除照片。 无法保存列表。
+	{text!}, {hold} + sticks: move	{text}，{hold} + 摇杆：移动
+	{text!}  |  {k}: Fluid	{text}  |  {k}：液体
+	{k}: End Scene	{k}：结束场景
+	{k}: Next Stage	{k}：下一阶段
+	{k}: Next Animation	{k}：下一动作
+	{line}\n{name} (pack {at}/{of})	{line}\n{name}（动作包 {at}/{of}）
+word	him	他
+word	her	她
+key	{a} or {b}	{a} 或 {b}
+key	None	无
+	Position saved	位置已保存
+	Language	语言 / Language
+	System	系统 / System
+	Language of VISF's texts. System uses the one Windows has. What is missing is shown in English. Open this page and the phone again to see all of it changed.	VISF 文字的语言。“系统”使用 Windows 的语言。缺少翻译的内容显示英文。重新打开此页面和手机后，全部文字才会更新。
+	or	或
+	Have Sex (Nude) - {place!}	做爱（裸体） - {place}
+	Have Sex (Her Outfit) - {place!}	做爱（穿她的衣服） - {place}
+	Have Sex (Keep Outfits) - {place!}	做爱（穿着衣服） - {place}
+	Have Sex (Her Bikini) - {place!}	做爱（穿她的比基尼） - {place}
+	Have Sex (Completely Nude) - {place!}	做爱（全裸） - {place}
+	Puts whoever you are moving back in place, and deletes the position saved for them in that animation. Controller: {bind!key}.	将正在移动的角色放回原位，并删除为该动作保存的位置。手柄：{bind}。

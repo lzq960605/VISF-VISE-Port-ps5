@@ -1,0 +1,34 @@
+pester\*.png (49) and apps\*.png (2)
+From: https://github.com/QQxiaoming/VISF-port-vise
+Commit: da99937c13d9810d1874ef208f3b5ddf27536767
+Paths: mods/intimacy/assets/pester/ and mods/intimacy/assets/apps/
+The VISF README describes the portraits as AI portraits.
+No explicit license found for the pictures themselves. Shared publicly by the modding community.
+They will be removed at the author's request.
+Changed here: only the date text inside each PNG was removed. The pixels are the same.
+
+packs\ (25 packs: 25 pack.json and 196 .panim)
+
+15 packs, 142 .panim:
+billyy_extended, car_front, car_rear, crib_bed_extra, crib_chair, crib_couch, crib_table,
+lucia_femdom_riding, lucia_furniture_pleasure, lucia_pleasure_bed, lucia_table_pleasure,
+lucia_wall_pleasure, mandy_bedroom_core, public_wall, sfm_pov_pack
+From: https://github.com/fxceless/VISF, version v0.1.25-wip, folder mods\intimacy\packs of its zip
+Source clips not recorded in the files.
+Used with the permission of fxceless, who told the maintainer of this fork that they are free to use.
+Changed here: only small settings of three positions in public_wall\pack.json.
+
+10 packs, 54 .panim, added in 1.1.0:
+foot_balance, foot_edge, foot_furniture, foot_pleasure, foot_tandem, foot_worship, pair_ff,
+threesome_fff, threesome_mff, threesome_mmf
+The name of each source clip is in the "source" field of pack.json. Some of these names point to
+an author: Anubs, Billyy, FlufyfoxOstim, Drago and Ace. Those clips are used with the permission of
+their authors, who told the maintainer of this fork that they are free to use. For 20 positions the clip has no name we
+recognize: source not recorded.
+Seven of them (foot_furniture, foot_pleasure, foot_worship, pair_ff, threesome_fff, threesome_mff,
+threesome_mmf) were prepared from VISF v0.1.26-wip, by fxceless. threesome_mff had 5 of its 23
+positions then. Some of their files changed here since.
+
+According to the maintainer of this fork, all the animation packs are free to use.
+There is no written license in the files. Any pack will be corrected or removed at its author's request.
+The list by position is in CREDITS.md.

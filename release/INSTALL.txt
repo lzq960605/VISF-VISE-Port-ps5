@@ -1,0 +1,229 @@
+VISF-VISE-Port 1.2.7 - INSTALLATION AND USE
+
+18+ ONLY. Explicit sexual content between fictional adults.
+
+WHAT'S NEW IN 1.2.7
+
+Played on one PC, and it worked. Two things did not come up in the game and
+were only checked by the automatic tests: a client who is let go because he
+runs away or gets back in his car, and one who gets tired after the whole 90
+seconds.
+
+- While the mod asks something, the options that were on the screen go away,
+  and so does the sentence of the job. They are back after it. They were on
+  the same keys as the answers, and the lists shook.
+- One press is for one option. The press that ended a dance could also clock
+  Lucia out: now the key or button has to be let go and pressed again.
+- Five sentences of the club and of the street clients named the wrong keys.
+  They name none now: the option on the screen shows its key.
+- With the keyboard, T stops a dance on the pole and the twerk, and a small
+  box with T above the list at the bottom right says so, usually with a gap in
+  between. It takes the place of the option with R, and R no longer stops
+  those two dances. If the box cannot be drawn, the option with R is back and
+  works.
+- With a controller there is no box: the option with B, or LB + D-pad down.
+- All of this is there too while a street client waits next to you. He goes on
+  waiting.
+- T and LB + D-pad down can be changed: VISF Settings > Keybinds > Outside a
+  Scene > Twerk / Stop Dancing. The box shows the key you choose. Without a
+  key, the option with R is there.
+- Your clothes stay as you leave them when you stop a dance, with a client or
+  without one. To dress, dance again and choose "Put Outfit Back On". Only
+  "Finish Show", for a client who has paid, still dresses you.
+- You can twerk again while a street client is on his way or waiting. He is
+  the same one. If you stop before a client has appeared, nobody comes.
+- Street clients no longer come at once. Nobody comes before 20 seconds of
+  twerk with 5 or more people on foot within 25 m, 35 seconds with 1 to 4, or
+  50 seconds with nobody around.
+- A street client who has walked up to you stands still until you talk to him,
+  send him away, or 90 seconds have gone by, without counting the pause. One
+  who runs away or gets back in his car on his own is let go.
+- Known: sometimes, when a client arrives, the game does not draw "Negotiate
+  with Client". A small line with the keys comes instead. Seen twice, cause
+  not known.
+
+NEW IN 1.2.6
+
+Twerk
+- T and LB + D-pad down start it only with empty hands and outside missions.
+  They still stop a dance, except while a client's question is on the
+  screen.
+
+Pole dance
+- "Dance on Pole" no longer appears for only walking up to a pole. Hold aim
+  next to one with empty hands, and press C or the right stick click. It goes
+  before the game's "Inspect", which is back when you stop aiming.
+- The club and paying clients are as before.
+- The camera of the dance no longer tells the game that every frame is a cut,
+  which very probably caused the grain in the picture. The grain was gone when
+  it was tried in the game.
+
+Options in a car
+- The options for the seats come hidden. Numpad . (N in the presets without a
+  Numpad) or LB + D-pad down shows them, and hides them again. Hidden, their
+  keys do nothing. They stay as you leave them, also after a restart.
+- Numpad . needs Num Lock on. With the controller buttons swapped, it is RB +
+  D-pad down.
+- While they are hidden, a small box at the bottom right says which key shows
+  them.
+- Change it in VISF Settings > Keybinds > Outside a Scene > Hide / Show Car
+  Options (Show: keyboard or controller).
+
+Tested
+- On one PC, in the game: the twerk (also that T does not start it during a
+  mission), hiding and showing the options in a car, Dance on Pole with the
+  keyboard and with a controller, and the camera of the pole dance. That camera
+  is not confirmed in the club or with clients.
+- Only by the automatic tests: that the options in a car come hidden in a new
+  installation, and that, with a controller, letting go of LB or RB with the
+  button of Dance on Pole already down does not start it.
+
+NEW IN 1.2.5
+
+Saved positions
+- Whoever you move during a scene, the whole scene and the male angle are
+  saved for that animation about a second after you stop, and are there again
+  after a restart. They go by the part (man or woman), not by the person.
+- Reset Position (Numpad 5, or RB + left stick click) deletes what is saved
+  for whoever is chosen, in that animation. Both can be changed in VISF
+  Settings > Keybinds > Move the Scene (Show: keyboard or controller).
+- They are in intimacy-positions.ini, next to vodka.exe. To delete them all,
+  close the game and delete that file.
+- 1.2.5 was tested in the game on one PC, with VODKA 0.9.2 and VISE 0.9.10.
+
+Languages
+- English, Spanish, Italian, Brazilian Portuguese, Russian and Simplified
+  Chinese: Pause > VISF Settings > General > Language. Without choosing, it
+  is the language of Windows, or English.
+- The ads of Fappages and the names of the positions stay in English. No
+  native speaker has checked the translations.
+- Russian was shown well. Chinese was not: on the only PC where it was tried,
+  with the game in another language, thick bars came out instead of letters
+  where the mod uses the game's own ones. They may be there when the game
+  itself is in Chinese, but nobody has confirmed it yet. If you play in
+  Chinese, please tell us how it looks.
+- If you see bars, squares or gaps in the menu, the options or the phone,
+  close the game and add this line to mods.ini. Those stay in English then:
+  intimacy.language_game_font = 0
+
+NEW IN 1.2.1
+
+Rhythm Minigame
+- On by default. Toggle it in Pause > VISF Settings > Scenes > Bodies.
+- During a scene, tap Left Shift, Cross (PlayStation) or A (Xbox) to start.
+  Match the number of taps per second shown inside the dial. Keep the marker
+  in the pink band. Holding the button counts as one press.
+- The target changes every ten seconds. The animation responds to your taps
+  and the requested pace. Your selected playback speed returns after the round.
+- Stay in range for at least 45 of 60 seconds (75%) to win. Success triggers
+  two short bursts of Fluid Effect on supported male characters if the effect
+  is enabled. After the result clears you can start another round.
+- The dial is implemented in VISF and drawn by VISE. It does not launch a
+  gym activity. Pause, menus and loss of focus suspend scoring.
+
+Fluid Effect
+- Hold U or Triangle (PlayStation) / Y (Xbox) without a shoulder modifier.
+  This works independently of the minigame. Release to stop.
+- To reassign it, open VISF Settings > Keybinds, set Show to Controller,
+  then select During a Scene > Fluid Effect. Choose Triangle/Y, Square/X,
+  L3 (left stick click) or None. Keyboard settings remain independent.
+- Both the dial and the fluid visuals require VISE.
+
+UPDATING FROM 1.2.0, 1.2.1, 1.2.5 OR 1.2.6
+Close the game and VODKA. Only replace mods\visf.dll. Keep mods.ini, your
+intimacy-keys.ini, contacts and the mods\intimacy folder unchanged.
+VISF now requires VISE: install it too if you do not have it.
+
+WHAT IT IS
+An unofficial fork of VISF (VI Sex Framework, by fxceless; based on
+v0.1.25-wip) that works next to VISE and Custom Radio. Everything is
+included, with the animations and the Pester pictures. It is not made,
+checked or supported by the author of VISF: do not report problems there.
+
+NEW SINCE 1.0.0, FROM 1.1.0
+- The women Jason meets are in the game's own Contacts, and some write first.
+- Messages on the phone, and a new page for Fappages (both need VISE).
+- New questions: the answers float next to the person.
+- Options for Lucia and Jason when you aim at the other one from close by.
+- Ten more animation packs, with 54 positions.
+- Whoever you invited leaves when a mission begins.
+- VISF Settings has six tabs.
+- Off by default, in Pause > VISF Settings > Scenes:
+  Three-Person Scenes (Experimental), with up to two companions.
+
+WHAT YOU NEED
+- GTA VI 1.0.2.1 (only that version)
+- VODKA (tested with 0.9.2): https://github.com/skuza-oss/vodka
+- VISE, required (tested with 0.9.10): https://github.com/letilav0/VISE
+  If you do not have it, install it first. Its download includes ViceHook.dll,
+  so there is no need to get ViceHook separately.
+
+INSTALL ("VODKA folder" = the folder with vodka.exe)
+If you have 1.0.0 or any later version, go to the UPDATE part for your version.
+VISF now requires VISE: when you update, install it too if you do not have it.
+1. Close the game and VODKA.
+2. If you do not have VISE, install it, with its own instructions. VISF
+   requires it.
+3. If you have the original VISF, remove its bbc_mods.dll.
+4. Copy everything in this zip into the VODKA folder. Let Windows merge the
+   "mods" folder.
+   - mods.ini turns VISF on: without it, it stays off. VODKA does not come
+     with this file; it is made for this mod.
+   - If you ALREADY HAVE a mods.ini, do not replace it. Add the lines of this
+     one that start with "intimacy." to yours. If some are already there,
+     change those: only the first line of each key counts.
+5. Start the game and open the pause menu. If you see "VISF Settings", the mod
+   is installed. If not, look at logs\visf.log in the VODKA folder.
+
+UPDATE FROM 1.1.0 OR 1.1.1
+1. Close the game and VODKA.
+2. Copy only mods\visf.dll from this zip over the one in the VODKA folder.
+   The animations and the pictures are the same. Keep your mods.ini, keys and
+   contacts.
+
+UPDATE FROM 1.0.0
+1. Close the game and VODKA.
+2. If you put your own pictures in mods\intimacy\pester or mods\intimacy\apps,
+   or changed a file in mods\intimacy\packs, make a copy of them first: files
+   with the same name are replaced.
+3. Copy everything in this zip into the VODKA folder, EXCEPT mods.ini. Keep
+   yours: it still works, like your keys and contacts, and the new options
+   need no line. Do not copy only visf.dll: the new animation packs are in
+   mods\intimacy.
+4. Put your own pictures back, if you had any.
+
+HOW TO USE IT
+1. Play as Jason, outside missions and with nobody following you. Walk up to
+   an adult woman on the street or in a club, with empty hands (no weapon).
+2. Hold aim on her from close by (right mouse button, or LT / L2). The options
+   appear at the bottom right.
+3. Keep aiming and choose:
+   - Smooth Flirt: E, or D-pad right.
+   - Bold Invite Home: C, or right stick click (R3).
+4. She may say yes at once. If not, a short chat opens: pick the replies she
+   likes to convince her. If she says no in the end, wait three minutes or try
+   someone else.
+5. If she says yes, she follows you. Aim at her again to see the new options.
+You can change the keys in Pause > VISF Settings > Keybinds. All the controls
+are in the README of the source code page (link below).
+
+REMOVE
+1. Close the game and VODKA.
+2. Delete mods\visf.dll, mods\intimacy, VISF-docs and VISF-README.txt from the
+   VODKA folder.
+3. Delete mods.ini and, if they are there, intimacy-keys.ini and
+   intimacy-positions.ini. If mods.ini has
+   lines of other mods, delete only those that start with "intimacy.".
+
+WHAT NOT TO DO
+- Do not have this VISF and the original (bbc_mods.dll) at the same time.
+- Do not delete xinput1_4.dll: VISE has a file with that name.
+
+SOURCE CODE, LICENSE AND CREDITS
+- Source code, controls, settings and known limits:
+  https://git.gtahub.st/froudump/VISF-VISE-Port
+- The code is GPL-3.0-or-later: VISF-docs\LICENSE.txt. Licenses of the
+  libraries in the DLL: VISF-docs\THIRD-PARTY-LICENSES.txt.
+- The animations and pictures are not ours. Who made them, and what we know
+  about their use: VISF-docs\CREDITS.md and mods\intimacy\ORIGIN.txt.
+- VISF-docs\SHA256SUMS.txt has the hash of every other file in this zip.
