@@ -1,0 +1,22 @@
+name: build visf patched
+on: [workflow_dispatch, push]
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: build
+        shell: pwsh
+        run: |
+          cd payload
+          cargo build --release --locked
+          Get-ChildItem target\release\*.dll, ..\visf-target\release\*.dll -ErrorAction SilentlyContinue | Select-Object FullName,Length
+          Copy-Item target\release\bbc_mods.dll ..\visf-patched.dll -ErrorAction SilentlyContinue
+          if (!(Test-Path ..\visf-patched.dll)) { Copy-Item ..\visf-target\release\bbc_mods.dll ..\visf-patched.dll }
+          Get-FileHash ..\visf-patched.dll
+      - uses: actions/upload-artifact@v4
+        with:
+          name: visf-patched-dll
+          path: visf-patched.dll
+          if-no-files-found: error
