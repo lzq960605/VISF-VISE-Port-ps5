@@ -102,6 +102,11 @@ fn start_title(base: usize, tls: u32) {
     if BOOTSTRAPPED.swap(true, Ordering::AcqRel) {
         return;
     }
+    // Darner checks the game's engine code (notably RVA_UNLOCK +0x4d9dab0)
+    // during its own startup. Patching hooks as soon as the image is mapped
+    // makes that check fail and the game exits. Wait until the engine has
+    // passed its checks before VISF installs its detours.
+    std::thread::sleep(std::time::Duration::from_secs(15));
     tracing::info!("bootstrap: Darner/native loader: title image found at {base:#x}, tls={tls}; calling bbc_mod_init from worker");
     crate::init_logging();
     crate::bbc_mod_init(base, tls);
