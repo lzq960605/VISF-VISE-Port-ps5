@@ -19,7 +19,10 @@ use windows_sys::Win32::System::Diagnostics::Debug::FlushInstructionCache;
 use windows_sys::Win32::System::LibraryLoader::{
     DisableThreadLibraryCalls, GetModuleFileNameW, GetModuleHandleW, GetProcAddress, LoadLibraryW,
 };
-use windows_sys::Win32::System::Memory::{PAGE_EXECUTE_READWRITE, PAGE_READWRITE, VirtualProtect};
+use windows_sys::Win32::System::Memory::{
+    MEM_COMMIT, MEMORY_BASIC_INFORMATION, PAGE_EXECUTE_READWRITE, PAGE_GUARD, PAGE_NOACCESS, PAGE_READWRITE,
+    VirtualProtect, VirtualQuery,
+};
 
 use crate::double_load::{self, Verdict};
 
@@ -39,6 +42,71 @@ static TITLE_BASE: AtomicUsize = AtomicUsize::new(0);
 static TITLE_TLS_INDEX: AtomicU32 = AtomicU32::new(u32::MAX);
 static ENTRY_INSTALLED: AtomicBool = AtomicBool::new(false);
 static BOOTSTRAPPED: AtomicBool = AtomicBool::new(false);
+
+/// Find the game's mapped PE image by its mainCRTStartup bytes. Darner and some
+/// other native mods loaders map the game image without going through the
+/// runner's LoadLibraryExW IAT slot, so the original bootstrap never arms.
+fn find_title_image() -> Option<(usize, u32)> {
+    unsafe {
+        let mut addr: usize = 0x10000;
+        loop {
+            let mut mbi: MEMORY_BASIC_INFORMATION = std::mem::zeroed();
+            let n = VirtualQuery(addr as *const c_void, &mut mbi, std::mem::size_of::<MEMORY_BASIC_INFORMATION>());
+            if n == 0 {
+                break;
+            }
+            let base = mbi.BaseAddress as usize;
+            let size = mbi.RegionSize;
+            if mbi.State == MEM_COMMIT && (mbi.Protect & (PAGE_NOACCESS | PAGE_GUARD)) == 0 {
+                let end = base.saturating_add(size);
+                let mut cand = (base + 0xFFFF) & !0xFFFF;
+                while cand.saturating_add(0x1000) < end {
+                    if let Some(tls) = inspect_title_image(cand) {
+                        return Some((cand, tls));
+                    }
+                    match cand.checked_add(0x10000) { Some(v) if v > cand => cand = v, _ => break }
+                }
+            }
+            let next = base.saturating_add(size);
+            if next <= addr { break; }
+            addr = next;
+        }
+    }
+    None
+}
+
+/// Start VISF after a non-standard loader (Darner) has mapped the title but
+/// never called bbc_mod_init itself. Runs on a worker thread created from
+/// DllMain, polls for up to 60 seconds, then starts once.
+fn wait_and_start_title() {
+    for _ in 0..600 {
+        let base = unsafe { GetModuleHandleW(std::ptr::null()) } as usize;
+        if base != 0 {
+            if let Some(tls) = unsafe { inspect_title_image(base) } {
+                start_title(base, tls);
+                return;
+            }
+        }
+        if let Some((base, tls)) = find_title_image() {
+            start_title(base, tls);
+            return;
+        }
+        std::thread::sleep(std::time::Duration::from_millis(100));
+    }
+    tracing::error!("bootstrap: title image was not found by scanner after 60 s; VISF will not start");
+}
+
+fn start_title(base: usize, tls: u32) {
+    TITLE_BASE.store(base, Ordering::Release);
+    TITLE_TLS_INDEX.store(tls, Ordering::Release);
+    if BOOTSTRAPPED.swap(true, Ordering::AcqRel) {
+        return;
+    }
+    tracing::info!("bootstrap: Darner/native loader: title image found at {base:#x}, tls={tls}; calling bbc_mod_init from worker");
+    crate::init_logging();
+    crate::bbc_mod_init(base, tls);
+    init_sibling_plugins(base, tls);
+}
 
 unsafe fn cstr_eq(mut ptr: *const u8, expected: &[u8]) -> bool {
     for &b in expected {
@@ -347,7 +415,10 @@ pub unsafe extern "system" fn DllMain(hinst: HMODULE, reason: u32, _reserved: *m
             crate::boot_note("VISF 0.1.25 (VISF-VISE-Port 1.2.7) loaded; VISF's own xinput1_4.dll is active and must start it");
         } else if !is_gui_launcher_host() {
             if unsafe { patch_host_iat_load_library_ex_w() } {
-                crate::boot_note("VISF 0.1.25 (VISF-VISE-Port 1.2.7) loaded; waiting for the runner to load the game");
+                crate::boot_note("VISF 0.1.25 (VISF-VISE-Port 1.2.7) loaded; waiting for runner, with Darner title-image scanner");
+                let _ = std::thread::Builder::new()
+                    .name("visf-start".to_owned())
+                    .spawn(wait_and_start_title);
             } else {
                 crate::boot_note("VISF 0.1.25 (VISF-VISE-Port 1.2.7) loaded under VIModLoader; direct bbc_mod_init fallback");
                 crate::bbc_mod_init(0x400000, 0);
